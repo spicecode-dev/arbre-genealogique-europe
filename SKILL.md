@@ -1,5 +1,5 @@
 ---
-name: arbre-genealogique-belge
+name: arbre-genealogique-europe
 description: Construire et vérifier un arbre généalogique, acte par acte. Sources détaillées pour la Belgique et la Suisse, méthode valable pour tout pays. À utiliser pour « commence mon arbre », « fais mon arbre », « retrouve mes ancêtres », « lis cet acte », « cherche un mariage dans Agatha ou FamilySearch », « vérifie mon arbre » ou « qu'est-ce qui reste à prouver ».
 ---
 

@@ -39,4 +39,4 @@ La chose à savoir avant de commencer, propre à ce pays. *(Exemples : en Suisse
 | --- | --- | --- | --- | --- |
 | | | | | |
 
-Aucun nom de famille, aucun acte, aucune image.
+Aucun nom de famille, aucun acte, aucune image, aucune publicité.

@@ -17,9 +17,13 @@ Toutes les aides sont utiles, même une seule ligne.
 
 1. Remplissez [`modeles/contribution.md`](modeles/contribution.md). **Votre IA peut le faire pour vous** : la demande à lui copier est dans le fichier.
 2. Relisez.
-3. Ouvrez [un nouveau message](https://github.com/spicecode-dev/arbre-genealogique-belge/issues/new/choose) (GitHub appelle cela une « issue »), choisissez le modèle et collez votre texte. Il faut un compte GitHub, gratuit.
+3. Ouvrez [un nouveau message](https://github.com/spicecode-dev/arbre-genealogique-europe/issues/new/choose) (GitHub appelle cela une « issue »), choisissez le modèle et collez votre texte. Il faut un compte GitHub, gratuit.
 
 Vous connaissez GitHub ? Proposez directement une « pull request », un sujet à la fois.
+
+## Pas de publicité
+
+On n'ajoute pas de lien pour vendre ou faire connaître un produit, même si une partie est gratuite. Un site d'archives ou un livre payant est accepté seulement s'il donne accès à des registres qu'on ne trouve pas gratuitement, et on écrit « payant ». S'il existe un site officiel, c'est lui qu'on met.
 
 ## Si une IA a aidé
 

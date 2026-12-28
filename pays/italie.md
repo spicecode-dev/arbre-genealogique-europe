@@ -4,7 +4,7 @@ Relevé en décembre 2026. Dates et délais contrôlés sur le portail officiel 
 
 ## La clé : la commune de l'époque
 
-L'Italie a beaucoup changé ses communes et ses provinces, surtout dans les années 1920. Le village de la famille a pu être réuni à un autre, puis séparé, ou changer de nom. Exemple : Enna s'appelait Castrogiovanni, dans la province de Caltanissetta. *(D'après l'article cité en bas de page.)*
+L'Italie a beaucoup changé ses communes et ses provinces, surtout dans les années 1920. Le village de la famille a pu être réuni à un autre, puis séparé, ou changer de nom. Exemple : Enna s'appelait Castrogiovanni, dans la province de Caltanissetta.
 
 Avant d'ouvrir un registre : **quel était le nom de la commune, et sa province, cette année-là ?** Sinon, on croit que le registre manque.
 
@@ -43,14 +43,10 @@ Plus récent : écrire à la commune.
 | --- | --- | --- | --- |
 | [Portale Antenati](https://antenati.cultura.gov.it/) | le site officiel : état civil et listes militaires, images des registres | gratuit | ouvert et vérifié |
 | [Antenati, mode d'emploi en français](https://antenati.cultura.gov.it/wp-content/uploads/2022/09/Faq-pdf-Fra.pdf) | dates par région, et comment chercher | gratuit | ouvert et vérifié |
+| [ISTAT, noms et changements des communes](https://www.istat.it/it/archivio/6789) | service officiel : anciens noms, communes supprimées depuis 1861 | gratuit | signalé, à vérifier |
+| [IndicePA](https://www.indicepa.gov.it/) | répertoire officiel : l'adresse électronique de chaque mairie | gratuit | signalé, à vérifier |
+| [Archives de Modène, outils en ligne](https://asmo.cultura.gov.it/fileadmin/user_upload/Mappatura_strumenti_online_genealogia_2025.pdf) | guide officiel des sites utiles, en italien | gratuit | signalé, à vérifier |
 | [FamilySearch, wiki Italie](https://www.familysearch.org/fr/wiki/Italie) | registres et index | compte gratuit | signalé, à vérifier |
-| [Atlas historique d'Atto](https://youratto.com/atlas/) | nom, province et archives d'une commune selon l'année, de 1563 à aujourd'hui | gratuit, sans compte selon l'auteur | ouvert, à contrôler |
-| [Adresses des mairies, Atto](https://youratto.com/ansc/) | où écrire, avec une demande toute prête en italien | idem | ouvert, à contrôler |
-| [Paroisses et diocèses, Atto](https://youratto.com/parrocchie/) | quel diocèse garde les vieux registres | idem | ouvert, à contrôler |
-| [Listes militaires, Atto](https://youratto.com/caduti/) | année d'appel et archives à consulter | idem | ouvert, à contrôler |
-| [Noms de famille, Atto](https://youratto.com/cognomi/) | région probable d'un nom : une estimation, jamais une preuve | idem | ouvert, à contrôler |
-
-Les outils Atto viennent d'une entreprise qui vend aussi un logiciel. Ils aident à trouver la bonne archive : le registre reste la preuve.
 
 ## Quatre pièges
 
@@ -75,4 +71,4 @@ Les outils Atto viennent d'une entreprise qui vend aussi un logiciel. Ils aident
 
 Aucun pour l'instant. Voir [`CONTRIBUTING.md`](../CONTRIBUTING.md).
 
-Merci à [Cemini23](https://x.com/Cemini23/status/2137257294656426151), auteur d'Atto, pour l'article qui a lancé cette page. Il propose aussi [ses propres règles de vérification](https://youratto.com/downloads/italian-genealogy-verify.md), en anglais, sous licence MIT.
+Les pièges de cette page s'inspirent d'un article de Cemini23 (X, 27 décembre 2026).

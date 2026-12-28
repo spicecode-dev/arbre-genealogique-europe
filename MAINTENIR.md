@@ -14,6 +14,7 @@ Pour la personne qui tient ce projet, et pour l'IA qui l'aide.
 - **Aucun nom de famille, acte ou image.** Sinon, supprimer le message, pas seulement le fermer.
 - **Une modification de `scripts/`** : la lire en entier, ou la faire relire. Refuser ce qu'on ne comprend pas.
 - **Une règle nouvelle** : est-elle utile à tous, et vraie ailleurs que dans une seule commune ?
+- **Un lien qui fait la publicité d'un produit** : le refuser, et chercher le site officiel à la place.
 - **Un lien court, un site payant ou inconnu** : ne pas l'ajouter sans l'avoir ouvert.
 
 ## Si une IA vous aide à trier

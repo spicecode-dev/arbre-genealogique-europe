@@ -1,6 +1,6 @@
 # Faire son arbre généalogique avec l'IA
 
-**Gratuit et ouvert à tous. Belgique et Suisse pour commencer, tous les pays bienvenus.**
+**Gratuit, sans publicité et ouvert à tous. L'Europe pour commencer, surtout la Belgique et la Suisse. Tous les pays sont bienvenus.**
 
 Votre IA vous pose des questions, vous aide à trouver les actes et à les lire. Elle vous dit toujours ce qui est **prouvé** et ce qui ne l'est pas. Pas besoin de savoir programmer, ni de connaître la généalogie.
 
@@ -12,7 +12,7 @@ Votre IA vous pose des questions, vous aide à trouver les actes et à les lire.
 
 ```text
 Aide-moi à faire mon arbre généalogique avec ce projet :
-https://github.com/spicecode-dev/arbre-genealogique-belge
+https://github.com/spicecode-dev/arbre-genealogique-europe
 
 Lis d'abord SKILL.md et references/questionnaire.md.
 Si tu ne peux pas ouvrir le lien, dis-le-moi, ne devine pas.
@@ -96,7 +96,7 @@ Vous avez trouvé un bon registre, un lien mort ou les sources de votre pays ? *
 Un « skill » est un mode d'emploi que Claude garde sous la main. Vous n'aurez plus à coller le texte de départ : dites « commence mon arbre ».
 
 - **Application Claude** : bouton vert *Code*, puis *Download ZIP*, et ajoutez ce fichier dans les réglages des skills, si votre compte le permet.
-- **Claude Code** : copiez ce dossier dans `~/.claude/skills/arbre-genealogique-belge`.
+- **Claude Code** : copiez ce dossier dans `~/.claude/skills/arbre-genealogique-europe`.
 
 </details>
 
@@ -134,6 +134,6 @@ Pour la personne qui tient le projet : [`MAINTENIR.md`](MAINTENIR.md).
 
 ## Merci
 
-Adaptation de [arbre-genealogique](https://github.com/glm02/arbre-genealogique) de glm02. Des règles de contrôle s'inspirent de [genesearch](https://github.com/datamoc/genesearch) de datamoc, de [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail) de Nacho Iacovino, de l'article de [Cemini23](https://x.com/Cemini23/status/2137257294656426151) sur l'Italie, et de celui de Baptiste Dubois, « Faites votre arbre généalogique avec l'IA » (X, 23 décembre 2026).
+Adaptation de [arbre-genealogique](https://github.com/glm02/arbre-genealogique) de glm02. Des règles de contrôle s'inspirent de [genesearch](https://github.com/datamoc/genesearch) de datamoc, de [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail) de Nacho Iacovino, d'un article de Cemini23 sur l'Italie, et de celui de Baptiste Dubois, « Faites votre arbre généalogique avec l'IA » (X, 23 décembre 2026).
 
 Licence [MIT](LICENSE) : libre à copier, modifier et partager.
