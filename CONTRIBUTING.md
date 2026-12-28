@@ -7,7 +7,7 @@ Toutes les aides sont utiles, même une seule ligne.
 ## Ce qu'on cherche
 
 - **Un pays ou une région qui manque** : votre IA remplit [`modeles/pays.md`](modeles/pays.md). La demande à lui copier est dans [`pays/`](pays/README.md). Trois liens vérifiés suffisent pour commencer.
-- **Un registre repéré** : commune, années, lien, et deux repères (« vue 84 = 1733 »). Chaque province a son fichier dans [`registres/`](registres/README.md). Pour l'étranger : [`pays/`](pays/voisins.md).
+- **Un registre repéré** : commune, années, lien, et deux repères (« vue 84 = 1733 »). Chaque province a son fichier dans [`registres/`](registres/README.md). Hors de Belgique : [`pays/`](pays/README.md).
 - **Un site** qui manque, ou un lien marqué « à vérifier » que vous avez testé.
 - **Un lien mort** ou un délai légal qui a changé, avec la page officielle.
 - **Une leçon** : une erreur que vous avez faite et la règle qui l'aurait évitée.

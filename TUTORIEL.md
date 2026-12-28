@@ -37,7 +37,7 @@ Créez un compte gratuit sur [Agatha](https://agatha.arch.be/) et sur [FamilySea
 3. Ouvrez la page de l'acte et lisez-la jusqu'en bas.
 4. Recommencez avec les parents que vous venez de trouver.
 
-Où chercher selon l'époque : [`references/sources-belgique.md`](references/sources-belgique.md). Les sites et les registres déjà repérés, province par province : [`registres/`](registres/README.md). Un ancêtre suisse : [`pays/suisse.md`](pays/suisse.md). Français, luxembourgeois, allemand ou néerlandais : [`pays/voisins.md`](pays/voisins.md).
+Où chercher selon l'époque : [`references/sources-belgique.md`](references/sources-belgique.md). Les sites et les registres déjà repérés, province par province : [`registres/`](registres/README.md). Un ancêtre suisse : [`pays/suisse.md`](pays/suisse.md). Italien : [`pays/italie.md`](pays/italie.md). Français, luxembourgeois, allemand ou néerlandais : [`pays/voisins.md`](pays/voisins.md).
 
 ## 5. Lire l'acte
 

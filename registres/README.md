@@ -18,4 +18,4 @@
 
 Les sites qui couvrent toute la Belgique sont dans [`references/sources-belgique.md`](../references/sources-belgique.md).
 
-Les adresses des sites communaux viennent en partie de la [liste par province de The Memory Palace](https://www.thememorypalace.ai/fr/blog/archives-genealogiques-en-ligne-belgique-par-province) et du [wiki Geneawiki](https://fr.geneawiki.com/wiki/Recherche_g%C3%A9n%C3%A9alogique_en_Belgique).
+Les adresses des sites communaux viennent en partie d'une liste de The Memory Palace et du [wiki Geneawiki](https://fr.geneawiki.com/wiki/Recherche_g%C3%A9n%C3%A9alogique_en_Belgique).
