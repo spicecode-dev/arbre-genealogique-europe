@@ -4,11 +4,15 @@ Pour les débutants, dans tous les pays. Les dates et les sites cités en exempl
 
 Une seule branche à la fois. Comptez une soirée pour les étapes 1 à 3.
 
+**Le chemin en bref** : [demander à la famille](#1-rassembler-ce-que-la-famille-sait) → [ouvrir un carnet](#2-ouvrir-un-carnet) → [prouver les plus proches](#3-prouver-dabord-les-plus-proches) → [chercher en ligne](#4-passer-aux-registres-en-ligne) → [lire l'acte](#5-lire-lacte) → [mettre une étiquette](#6-donner-un-niveau-à-chaque-lien) → recommencer.
+
+Un mot inconnu ? Voir [les mots à connaître](README.md#les-mots-à-connaître).
+
 Pas besoin d'une IA pour suivre ce tutoriel : elle aide surtout à lire les vieilles écritures et à ne rien oublier.
 
 ## 1. Rassembler ce que la famille sait
 
-**Avec une IA** : laissez-la vous poser les questions. Copiez la demande en bas de [`references/questionnaire.md`](references/questionnaire.md), ou dites « commence mon arbre » si le skill est installé. Comptez dix minutes. « Je ne sais pas » est une bonne réponse.
+**Avec une IA** : laissez-la vous poser les questions. Copiez la demande en bas de [`references/questionnaire.md`](references/questionnaire.md), ou [le texte de la page d'accueil](README.md#commencer-maintenant). Comptez dix minutes. « Je ne sais pas » est une bonne réponse.
 
 **Sans IA** : suivez les mêmes questions, seul ou avec un parent.
 
@@ -28,7 +32,7 @@ Parents, puis grands-parents, avec un vrai papier. On croit les connaître, et c
 
 Créez un compte gratuit sur [Agatha](https://agatha.arch.be/) et sur [FamilySearch](https://www.familysearch.org/). Puis, pour chaque couple :
 
-1. Cherchez le **mariage**. Après 1796, il nomme les parents des deux mariés.
+1. Cherchez le **mariage**. En Belgique, à partir de 1796, il nomme les parents des deux mariés.
 2. Passez par la **table des noms**, à la fin de l'année ou du registre.
 3. Ouvrez la page de l'acte et lisez-la jusqu'en bas.
 4. Recommencez avec les parents que vous venez de trouver.
@@ -49,6 +53,8 @@ Peu de crédits chez Claude ? Faites ouvrir les pages par une autre IA et gardez
 - **À confirmer** : relevé, avis de décès, arbre en ligne.
 - **Hypothèse** : même nom, âge possible, souvenir.
 
+**Exemple inventé.** Vous cherchez les parents d'Anatole Vanhouture. L'arbre d'un inconnu dit « fils de Fulgence » : c'est une hypothèse. Une liste de baptêmes dit la même chose : à confirmer. Vous ouvrez l'acte de mariage d'Anatole et vous lisez « fils de Fulgence » : c'est prouvé.
+
 Marquez clairement tout ce qui n'est pas prouvé. Un trou honnête vaut mieux qu'un ancêtre faux.
 
 ## 7. Quand on bloque
@@ -63,7 +69,9 @@ Deux familles possibles ? Gardez la plus probable dans l'arbre et rangez l'autre
 
 ## 8. Mettre en page
 
-Recopiez vos données dans un fichier `ma-famille.local.json`, sur le modèle de [`assets/exemple.json`](assets/exemple.json), puis :
+**Avec une IA** : demandez « Mets mon arbre dans le format de `assets/exemple.json`, puis fais-en une page web ». Rien à taper vous-même.
+
+**À la main, sur ordinateur** : recopiez vos données dans un fichier `ma-famille.local.json`, sur le modèle de [`assets/exemple.json`](assets/exemple.json), puis :
 
 ```bash
 python3 scripts/priorites.py ma-famille.local.json

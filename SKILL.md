@@ -39,15 +39,15 @@ Finir par un résumé à corriger, l'arbre de départ, les trous et les trois pr
 
 ## 2. Remonter le temps
 
+**Le pays d'abord.** Demander dans quel pays la famille a vécu, puis ouvrir le bon fichier de `pays/`. Ne pas appliquer les dates et les délais belges ailleurs. Si le pays manque : chercher les archives officielles, ouvrir chaque lien, remplir `modeles/pays.md`, s'en servir pour la personne, puis proposer la page au projet selon l'accord donné. Ne jamais refuser un arbre parce que son pays n'est pas encore là. En Suisse, trouver d'abord le **lieu d'origine**.
+
+En Belgique :
+
 1. **Papiers de famille** : carnet de mariage, faire-part, souvenirs mortuaires, photos annotées.
 2. **Actes récents** : avis de décès en ligne, puis commune. Voir les délais plus bas.
 3. **État civil, de 1796 à environ 1920** : commencer par le **mariage**. Il nomme les parents des deux mariés.
 4. **Registres de paroisse, avant 1796** : baptêmes, mariages, sépultures, souvent en latin.
 5. **Compléments** : registres de population, pièces de mariage, notaires, presse, milice, morts de guerre.
-
-**Le pays d'abord.** Demander dans quel pays la famille a vécu, puis ouvrir le bon fichier de `pays/`. Ne pas appliquer les dates et les délais belges ailleurs. Si le pays manque : chercher les archives officielles, ouvrir chaque lien, remplir `modeles/pays.md`, s'en servir pour la personne, puis proposer la page au projet selon l'accord donné. Ne jamais refuser un arbre parce que son pays n'est pas encore là.
-
-Chemin ci-dessous : Belgique. En Suisse, trouver d'abord le **lieu d'origine**.
 
 Chemin dans un registre : table alphabétique de fin d'année ou table décennale, puis numéro, puis photo de l'acte.
 

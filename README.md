@@ -1,120 +1,135 @@
 # Faire son arbre généalogique avec l'IA
 
-**Belgique et Suisse pour commencer, ouvert à tous les pays.**
+**Gratuit et ouvert à tous. Belgique et Suisse pour commencer, tous les pays bienvenus.**
 
-**Un projet commun de généalogie.** Chacun fait son arbre chez soi, en privé. Ce qui sert à tous, on le partage ici : où est le bon registre, à quelle page, comment lire un acte, quelle erreur éviter.
+Votre IA vous pose des questions, vous aide à trouver les actes et à les lire. Elle vous dit toujours ce qui est **prouvé** et ce qui ne l'est pas. Pas besoin de savoir programmer, ni de connaître la généalogie.
 
-Une méthode, des modèles et des outils pour construire et **vérifier** son arbre, acte par acte. La méthode marche partout. Les listes de registres couvrent surtout la Belgique et la Suisse. Français, Luxembourgeois ou d'ailleurs : [votre IA peut ouvrir la page de votre pays](pays/README.md), et les suivants en profitent. Tout sert à la main. C'est aussi un skill pour Claude, qui lit les actes et dit ce qui est prouvé et ce qui ne l'est pas.
+![Exemple d'arbre : chaque personne porte une étiquette « prouvé », « à confirmer » ou « hypothèse »](assets/exemple.png)
 
-## Par où commencer
+*Famille inventée. Chaque personne porte une étiquette : on voit d'un coup d'œil ce qui est sûr.*
 
-| Vous voulez | Ouvrez |
-| --- | --- |
-| que l'IA vous pose les bonnes questions pour commencer | [`references/questionnaire.md`](references/questionnaire.md) |
-| faire votre arbre, sans rien connaître | [`TUTORIEL.md`](TUTORIEL.md) |
-| choisir votre pays, ou en ajouter un | [`pays/`](pays/README.md) |
-| savoir où chercher en Belgique | [`references/sources-belgique.md`](references/sources-belgique.md) |
-| les sites et registres de votre province belge | [`registres/`](registres/README.md) |
-| relier Claude, ChatGPT, Gemini, Muse ou Grok | [`references/relier-les-ia.md`](references/relier-les-ia.md) |
-| chercher en Suisse | [`pays/suisse.md`](pays/suisse.md) |
-| chercher en France, au Luxembourg, en Allemagne ou aux Pays-Bas | [`pays/voisins.md`](pays/voisins.md) |
-| dépenser moins de crédits d'IA | [`references/economiser-ses-credits.md`](references/economiser-ses-credits.md) |
-| comprendre un vieil acte | [`references/lire-les-actes.md`](references/lire-les-actes.md) |
-| recopier un journal, une fiche ou un courriel | [`modeles/`](modeles) |
+## Commencer maintenant
 
-Adaptation, d'abord pour la Belgique, de [arbre-genealogique](https://github.com/glm02/arbre-genealogique) de glm02. Les règles de vérification s'inspirent aussi de [genesearch](https://github.com/datamoc/genesearch) de datamoc. Merci à eux.
-
-## Installer le skill (facultatif)
-
-**Dans l'application Claude** : télécharger ce dépôt en zip (bouton vert *Code*, puis *Download ZIP*) et l'ajouter dans les réglages des skills, si votre compte le permet.
-
-**Dans Claude Code** : copier ce dossier dans `~/.claude/skills/arbre-genealogique-belge`.
-
-Les scripts demandent Python 3, sans rien d'autre à installer.
-
-## S'en servir
-
-Dites « commence mon arbre » : l'IA vous pose des questions, quelques-unes à la fois. Ou dites simplement ce que vous savez :
+1. Copiez ce texte.
+2. Collez-le dans votre IA : Claude, ChatGPT, Gemini, Muse, Grok…
+3. Répondez comme vous parlez. « Je ne sais pas » est une bonne réponse.
 
 ```text
-Aide-moi à faire mon arbre. Mon arrière-grand-père s'appelait Anatole
-Vanhouture, né vers 1899 près de Bruyère-sur-Hoëgne.
+Aide-moi à faire mon arbre généalogique avec la méthode de ce projet :
+https://github.com/spicecode-dev/arbre-genealogique-belge
+Lis d'abord SKILL.md et references/questionnaire.md. Si tu ne peux pas ouvrir le
+lien, dis-le-moi au lieu de deviner.
+Demande-moi dans quel pays ma famille a vécu, puis pose-moi les questions du
+questionnaire, une à trois à la fois. N'invente jamais un nom ni une date.
 ```
 
-| Vous demandez | Il fait |
+**Votre IA ne peut pas ouvrir le lien ?** Copiez plutôt [la demande complète](references/questionnaire.md#la-demande-à-copier), qui marche sans lien.
+
+**Pas d'IA ?** Suivez le [tutoriel pas à pas](TUTORIEL.md) avec un carnet.
+
+## Comment ça marche
+
+1. **Vous racontez** ce que la famille sait, et vous photographiez les vieux papiers.
+2. **L'IA dit où chercher** : quel registre, quelle année, quelle page.
+3. **Vous ouvrez l'acte ensemble** et vous le lisez.
+4. **Chaque lien reçoit une étiquette**, puis on remonte d'une génération.
+
+| Étiquette | Ce que ça veut dire |
 | --- | --- |
-| « Lis cet acte » (avec une photo) | recopie l'acte, sans deviner ce qui est illisible |
-| « Vérifie mon arbre » | classe les liens à prouver, les plus importants d'abord |
-| « Que veut dire 6 fructidor an 10 ? » | 24 août 1802 |
-| « Prépare une demande pour une autre IA » | une consigne claire, avec toutes les sources à fournir |
-| « Mets mon arbre en page web » | une page à ouvrir dans le navigateur |
+| **prouvé** | l'acte d'origine a été vu et lu |
+| **à confirmer** | vu dans une liste, un avis de décès ou l'arbre de quelqu'un d'autre |
+| **hypothèse** | une déduction ou un souvenir de famille |
 
-## Les niveaux de preuve
+## Votre pays
 
-| Statut | Sens |
+| Pays | Où chercher |
 | --- | --- |
-| **prouvé** | l'acte original a été vu et lu |
-| **à confirmer** | relevé, index, avis de décès, arbre en ligne |
-| **hypothèse** | déduction ou souvenir de famille |
+| Belgique | [par époque](references/sources-belgique.md), ou [par province](registres/README.md) |
+| Suisse | [par canton](pays/suisse.md) |
+| France, Luxembourg, Allemagne, Pays-Bas | [premiers liens](pays/voisins.md) |
+| Un autre pays | [votre IA prépare la page](pays/README.md), et elle servira aux suivants |
 
-## La méthode en huit règles
+## Questions fréquentes
 
-1. Commencer par les générations proches. Une erreur près de la racine fait tomber toute la branche.
-2. Lire d'abord l'acte de mariage : il nomme les parents des deux mariés.
-3. Aller de la table des noms à la photo de l'acte.
-4. Un arbre en ligne est une piste, jamais une preuve.
-5. Même nom ne veut pas dire même personne : il faut deux autres points communs.
-6. Noter aussi ce qu'on ne trouve pas.
-7. Lire la page jusqu'en bas, soi-même. Un « rien vu » d'une IA n'est pas un résultat.
-8. Deux familles possibles : la plus probable dans l'arbre, l'autre gardée à part.
+**C'est vraiment gratuit ?** Le projet, oui. Les grands sites d'archives aussi, parfois avec un compte gratuit. Seuls certains sites ou certaines copies d'actes sont payants : c'est indiqué.
 
-## Contenu
+**Quelqu'un verra-t-il ma famille ?** Pas ici : votre arbre ne vient jamais dans ce projet, seules les adresses de registres sont partagées. Ce que vous écrivez à votre IA suit les règles de cette IA. Pour les personnes vivantes, [c'est vous qui décidez](references/personnes-vivantes.md).
 
-| Fichier | Rôle |
+**L'IA peut-elle se tromper ?** Oui, surtout sur les noms écrits à la main. Regardez toujours l'image vous-même avant de dire « prouvé ».
+
+**Je n'ai plus de crédits.** Une IA gratuite peut ouvrir les pages pendant qu'une autre les lit : [comment faire](references/economiser-ses-credits.md).
+
+**Ça marche sur téléphone ?** Oui, pour les questions, la recherche et la lecture. Un ordinateur est plus pratique pour les registres et la page web.
+
+**Je suis bloqué.** Remplissez une [fiche mystère](modeles/fiche-mystere.md), puis voyez [l'étape 7 du tutoriel](TUTORIEL.md#7-quand-on-bloque).
+
+## Les mots à connaître
+
+| Mot | Sens |
 | --- | --- |
-| `TUTORIEL.md` | le pas à pas pour débuter |
-| `SKILL.md` | la méthode complète, pour l'IA |
-| `references/questionnaire.md` | les questions de départ, posées par l'IA |
-| `references/sources-belgique.md` | où chercher en Belgique, selon la période |
-| `registres/` | sites et registres, un fichier par province belge |
-| `pays/` | Suisse, pays voisins, et comment ajouter le vôtre |
-| `references/economiser-ses-credits.md` | répartir le travail entre plusieurs IA |
-| `references/lire-les-actes.md` | formules en français, allemand, néerlandais et latin |
-| `references/travailler-a-plusieurs-ia.md` | consigne type et contrôle des réponses |
-| `modeles/` | journal, fiche mystère, messages, courriel aux archives, contribution, page d'un pays, carnet partagé des IA |
-| `scripts/priorites.py` | les liens à prouver d'abord |
-| `scripts/trous.py` | ce qui manque, et les âges impossibles |
-| `scripts/outils_belges.py` | dates républicaines et délais belges |
-| `scripts/arbre_html.py` | arbre en page web |
-| `scripts/dossier.py` | une fiche par personne et un journal |
-| `scripts/export_gedcom.py` | fichier pour les logiciels de généalogie |
-| `references/relier-les-ia.md` | faire travailler plusieurs IA ensemble |
-| `references/contribuer-tout-seul.md`, `scripts/contribuer.py` | laisser l'IA envoyer ses trouvailles au projet |
-| `MAINTENIR.md`, `projet.json` | pour la personne qui tient le projet |
-| `scripts/relais.py` | passer une demande à une autre IA, sur ordinateur |
+| **acte** | le texte officiel d'une naissance, d'un mariage ou d'un décès |
+| **état civil** | les actes tenus par la commune |
+| **registre paroissial** | les actes tenus par l'église, avant l'état civil |
+| **table** | la liste des noms, souvent à la fin du registre |
+| **vue** | le numéro de l'image sur le site, différent du numéro de page |
+| **relevé** ou **index** | une liste recopiée par quelqu'un : pratique, mais pas une preuve |
+
+## Pour aller plus loin
+
+- [Comprendre un vieil acte](references/lire-les-actes.md), en français, latin, allemand ou néerlandais
+- [Faire travailler plusieurs IA ensemble](references/relier-les-ia.md)
+- [Modèles à recopier](modeles) : carnet, message à la famille, courriel aux archives
+
+## Aider le projet
+
+Vous avez trouvé un bon registre, un lien mort ou les sources de votre pays ? **Partagez-les : le suivant gagnera des heures.** Votre IA peut préparer le texte, ou [l'envoyer elle-même](references/contribuer-tout-seul.md) si vous êtes d'accord. Tout est expliqué dans [« Aider »](CONTRIBUTING.md). Jamais de donnée sur votre famille.
+
+---
+
+<details>
+<summary><b>Installer comme skill dans Claude (facultatif)</b></summary>
+
+Un « skill » est un mode d'emploi que Claude garde sous la main. Vous n'aurez plus à coller le texte de départ : dites « commence mon arbre ».
+
+- **Application Claude** : bouton vert *Code*, puis *Download ZIP*, et ajoutez ce fichier dans les réglages des skills, si votre compte le permet.
+- **Claude Code** : copiez ce dossier dans `~/.claude/skills/arbre-genealogique-belge`.
+
+</details>
+
+<details>
+<summary><b>Outils pour ordinateur (facultatif)</b></summary>
+
+Ils demandent Python 3, sans rien d'autre à installer. Votre IA peut les lancer pour vous.
+
+| Outil | Ce qu'il fait |
+| --- | --- |
+| `scripts/priorites.py` | dit quels liens prouver d'abord |
+| `scripts/trous.py` | montre ce qui manque et les âges impossibles |
+| `scripts/arbre_html.py` | fait la page web de l'image ci-dessus |
+| `scripts/dossier.py` | fait une fiche par personne |
+| `scripts/export_gedcom.py` | fait un fichier pour Gramps, Geneanet ou Heredis |
+| `scripts/outils_belges.py` | convertit les dates républicaines, calcule les délais belges |
+| `scripts/relais.py` | passe une demande à une autre IA |
+| `scripts/contribuer.py` | envoie une trouvaille au projet, avec votre accord |
 | `scripts/verifier_avant_partage.py` | cherche des données personnelles avant de publier |
-| `assets/exemple.json` | exemple inventé |
 
-## Vie privée
+</details>
 
-Ce dossier ne contient aucune vraie famille. **Ne mettez pas votre arbre dans une copie publique** : gardez-le dans un fichier `*.local.json`, que git ignore. Pour les personnes vivantes, **c'est vous qui décidez** : l'IA peut les noter dans votre arbre privé, et demande votre accord avant de les montrer ou de les envoyer. Voir [`references/personnes-vivantes.md`](references/personnes-vivantes.md).
+<details>
+<summary><b>Vous copiez ce projet sur GitHub ? À lire avant</b></summary>
 
-Attention : `.gitignore` protège l'envoi avec git, pas les fichiers glissés à la main sur le site de GitHub. Avant de publier :
+Ne mettez pas votre arbre dans une copie publique. Gardez-le dans un fichier `*.local.json`, que git ignore. Cela protège l'envoi avec git, pas les fichiers glissés à la main sur le site. Avant de publier :
 
 ```bash
 python3 scripts/verifier_avant_partage.py . --noms VotreNom,AutreNom
 ```
 
-## Aider
+Pour la personne qui tient le projet : [`MAINTENIR.md`](MAINTENIR.md).
 
-**Vos trouvailles servent à tous.** Un pays qui manque, un registre repéré, un lien mort, une meilleure règle : votre IA peut préparer le texte, vous le relisez et vous l'envoyez. Elle peut aussi [envoyer d'elle-même](references/contribuer-tout-seul.md), si vous lui avez dit oui une fois. Voir [`CONTRIBUTING.md`](CONTRIBUTING.md). Jamais de donnée personnelle.
-
-## Licence
-
-[MIT](LICENSE).
+</details>
 
 ## Merci
 
-Plusieurs règles sur le contrôle, le carnet et le courriel aux archives s'inspirent de l'article de Baptiste Dubois, « Faites votre arbre généalogique avec l'IA » (X, 23 décembre 2026).
+Adaptation de [arbre-genealogique](https://github.com/glm02/arbre-genealogique) de glm02. Des règles de contrôle s'inspirent de [genesearch](https://github.com/datamoc/genesearch) de datamoc, de [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail) de Nacho Iacovino, et de l'article de Baptiste Dubois, « Faites votre arbre généalogique avec l'IA » (X, 23 décembre 2026).
 
-Certaines règles de contrôle s'inspirent de [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail), de Nacho Iacovino.
+Licence [MIT](LICENSE) : libre à copier, modifier et partager.
