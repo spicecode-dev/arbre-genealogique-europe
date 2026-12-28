@@ -15,7 +15,7 @@ Fichiers utiles (chemins relatifs au dossier du skill) :
 - `references/lire-les-actes.md` : formules en français, allemand, néerlandais et latin, calendrier républicain.
 - `references/travailler-a-plusieurs-ia.md` : consignes types et contrôle des réponses.
 - `registres/` : sites et registres déjà repérés, un fichier par province belge. Ouvrir seulement celui de la province cherchée.
-- `pays/suisse.md` et `pays/voisins.md` : ancêtres suisses, français, luxembourgeois, allemands ou néerlandais.
+- `pays/suisse.md`, `pays/italie.md` et `pays/voisins.md` : ancêtres suisses, italiens, français, luxembourgeois, allemands ou néerlandais.
 - `references/personnes-vivantes.md` : quand demander l'accord pour les vivants.
 - `references/relier-les-ia.md` : faire passer les demandes entre l'IA chef et les IA chercheuses.
 - `scripts/relais.py` : envoyer une demande à une autre IA en ligne de commande, avec accord.
@@ -145,6 +145,9 @@ Après une heure sans acte nouveau, ou quand il ne reste qu'à confirmer du prob
 
 ### Quand ça bloque
 
+- Avant de chercher : comment s'appelait la commune cette année-là, et l'état civil y existait-il déjà ? Sinon, on cherche un registre qui n'a jamais existé.
+- Homme introuvable : essayer les listes militaires, environ vingt ans après la naissance. Elles nomment souvent les parents.
+- « Pas trouvé » s'écrit avec le site, la commune, le type de registre et les années lues.
 - Acte absent : essayer l'année d'avant et d'après, la commune voisine, puis un autre acte de la même personne.
 - Registre manquant en ligne : préparer un courriel court aux Archives de l'État, avec ce qui a déjà été vérifié et **une seule demande**. Le montrer avant tout envoi. L'utilisateur l'envoie lui-même.
 

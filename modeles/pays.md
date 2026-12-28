@@ -4,7 +4,7 @@ Relevé en [mois et année]. Page à enregistrer sous `pays/[pays].md`.
 
 ## La clé
 
-La chose à savoir avant de commencer, propre à ce pays. *(Exemple : en Suisse, le lieu d'origine.)*
+La chose à savoir avant de commencer, propre à ce pays. *(Exemples : en Suisse, le lieu d'origine ; en Italie, le nom de la commune à l'époque.)*
 
 ## Selon l'époque
 

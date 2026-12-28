@@ -6,6 +6,7 @@ Le projet a commencé avec la **Belgique** et la **Suisse**. Il est ouvert à to
 | --- | --- | --- |
 | Belgique | [`registres/`](../registres/README.md), [`sources-belgique.md`](../references/sources-belgique.md) | complet pour les sites, repères surtout à Liège |
 | Suisse | [`suisse.md`](suisse.md) | sites et cantons romands, repères à ajouter |
+| Italie | [`italie.md`](italie.md) | dates, délais et sites, repères à ajouter |
 | France | [`voisins.md`](voisins.md#france) | premiers liens, page à créer |
 | Luxembourg | [`voisins.md`](voisins.md#grand-duché-de-luxembourg) | premiers liens, page à créer |
 | Allemagne | [`voisins.md`](voisins.md#allemagne) | premiers liens, page à créer |

@@ -49,6 +49,7 @@ N'invente jamais un nom ni une date.
 | --- | --- |
 | Belgique | [par époque](references/sources-belgique.md), ou [par province](registres/README.md) |
 | Suisse | [par canton](pays/suisse.md) |
+| Italie | [par région](pays/italie.md) |
 | France, Luxembourg, Allemagne, Pays-Bas | [premiers liens](pays/voisins.md) |
 | Un autre pays | [votre IA prépare la page](pays/README.md), et elle servira aux suivants |
 
@@ -133,6 +134,6 @@ Pour la personne qui tient le projet : [`MAINTENIR.md`](MAINTENIR.md).
 
 ## Merci
 
-Adaptation de [arbre-genealogique](https://github.com/glm02/arbre-genealogique) de glm02. Des règles de contrôle s'inspirent de [genesearch](https://github.com/datamoc/genesearch) de datamoc, de [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail) de Nacho Iacovino, et de l'article de Baptiste Dubois, « Faites votre arbre généalogique avec l'IA » (X, 23 décembre 2026).
+Adaptation de [arbre-genealogique](https://github.com/glm02/arbre-genealogique) de glm02. Des règles de contrôle s'inspirent de [genesearch](https://github.com/datamoc/genesearch) de datamoc, de [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail) de Nacho Iacovino, de l'article de [Cemini23](https://x.com/Cemini23/status/2137257294656426151) sur l'Italie, et de celui de Baptiste Dubois, « Faites votre arbre généalogique avec l'IA » (X, 23 décembre 2026).
 
 Licence [MIT](LICENSE) : libre à copier, modifier et partager.
