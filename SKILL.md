@@ -22,6 +22,7 @@ Fichiers utiles (chemins relatifs au dossier du skill) :
 - `references/economiser-ses-credits.md` : qui fait quoi quand plusieurs IA travaillent.
 - `references/contribuer-tout-seul.md` et `scripts/contribuer.py` : envoyer soi-même une source ou une amélioration, après un accord donné une fois.
 - `modeles/contribution.md` : proposer une source ou une amélioration au projet.
+- `modeles/demande-complete.md` : la fiche à remplir d'un coup, et les résultats à offrir (carte, histoires, enquête, document de famille).
 - `modeles/` : journal, fiche mystère, messages, courriel aux archives.
 - `scripts/priorites.py` : quels liens prouver d'abord.
 - `scripts/trous.py` : ce qui manque, et les âges impossibles.
@@ -157,7 +158,11 @@ Partir des actes. Séparer ce qui est prouvé pour la personne de ce qui est vra
 
 Un arbre n'est pas qu'une liste de dates. Noter ce qui raconte la famille : métiers, signatures, jumeaux, témoins, voyages, guerres. Chaque histoire garde ses sources, et une histoire non prouvée est marquée « à vérifier ».
 
-Terminer chaque séance par trois lignes : ce qui est prouvé, ce qui reste en doute, la prochaine piste. Mettre le carnet à jour : cherché, trouvé, corrigé, pas trouvé, bloqué.
+Une légende se vérifie étape par étape : dire laquelle est la plus fragile. Un crime ou un scandale demande un acte, et l'accord de la personne si des proches sont encore vivants.
+
+Numéroter les ancêtres en **Sosa** : la personne de départ est 1, le père de n est 2n, la mère 2n + 1.
+
+Terminer chaque étape par quatre lignes : trouvé, sûr, bloqué, ce qu'on attend de la personne. Donner aussi la prochaine piste. Mettre le carnet à jour : cherché, trouvé, corrigé, pas trouvé, bloqué.
 
 ### Économiser les crédits
 

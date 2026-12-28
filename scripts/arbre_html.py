@@ -148,12 +148,13 @@ class Arbre:
             return "<p><em>Aucune source</em></p>"
         return f"<details><summary>Sources ({len(lignes)})</summary><ul>{''.join(lignes)}</ul></details>"
 
-    def carte(self, cle, role="", statut_lien=None):
+    def carte(self, cle, role="", statut_lien=None, sosa=None):
         personne = self.personnes[cle]
         statut = self.statut(personne)
         entete = f'<p class="role">{texte(role)}' if role else ""
         if role:
             entete += f" · lien {STATUTS[statut_lien]}" if statut_lien else ""
+            entete += f" · n° {sosa}" if sosa else ""
             entete += "</p>"
         if self.masquee(personne):
             return (
@@ -180,19 +181,20 @@ class Arbre:
         corps.append(self.sources(personne))
         return f'<article class="carte {statut}" id="{self.ancres[cle]}">{entete}{"".join(corps)}</article>'
 
-    def noeud(self, cle, role="", statut_lien=None, chemin=()):
+    def noeud(self, cle, role="", statut_lien=None, chemin=(), sosa=None):
         if cle in chemin:
             raise ValueError(f"boucle de filiation autour de {cle!r}")
         if cle in self.vues:
             return f'<div class="renvoi">{texte(role)} : <a href="#{self.ancres[cle]}">{texte(self.nom(cle))}</a> (déjà affiché)</div>'
         self.vues.add(cle)
         personne = self.personnes[cle]
-        html = self.carte(cle, role, statut_lien)
+        html = self.carte(cle, role, statut_lien, sosa)
         branches = []
         for parent, role_parent in self.parents(personne):
             champ = "statut_pere" if role_parent == "Père" else "statut_mere"
             lien = self.statut(personne, champ)
-            branches.append(f'<div class="branche">{self.noeud(parent, role_parent, lien, chemin + (cle,))}</div>')
+            numero = (2 * sosa + (role_parent == "Mère")) if sosa else None
+            branches.append(f'<div class="branche">{self.noeud(parent, role_parent, lien, chemin + (cle,), numero)}</div>')
         if branches:
             html += f'<div class="parents">{"".join(branches)}</div>'
         return f'<div class="noeud">{html}</div>'
@@ -218,7 +220,7 @@ class Arbre:
                 titre_section = "Ascendance"
                 if not self.masquee(self.personnes[racine]):
                     titre_section += f" de {texte(self.nom(racine))}"
-                sections.append(f'<h2>{titre_section}</h2><div class="defile">{self.noeud(racine)}</div>')
+                sections.append(f'<h2>{titre_section}</h2><div class="defile">{self.noeud(racine, sosa=1 if len(self.racines()) == 1 else None)}</div>')
         autres = [c for c in self.personnes if c not in self.vues]
         if autres:
             sections.append(f'<h2>Autres personnes</h2><div class="autres">{"".join(self.carte(c) for c in autres)}</div>')

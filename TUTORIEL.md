@@ -82,6 +82,8 @@ python3 scripts/export_gedcom.py ma-famille.local.json -o mon-arbre.ged
 
 La première commande dit quoi prouver d'abord. Les deux dernières créent une page web et un fichier pour Gramps, Geneanet ou Heredis.
 
+Envie d'une carte, d'un récit ou d'une enquête à suspense ? Les textes à copier : [`modeles/demande-complete.md`](modeles/demande-complete.md#les-résultats-à-offrir).
+
 ## 9. Partager sans gêner personne
 
 - Personnes vivantes : c'est vous qui décidez ce qui est montré, et à qui. Demandez-leur avant de partager : [`references/personnes-vivantes.md`](references/personnes-vivantes.md).

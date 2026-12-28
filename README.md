@@ -22,7 +22,9 @@ les questions du questionnaire, une à trois à la fois.
 N'invente jamais un nom ni une date.
 ```
 
-**Votre IA ne peut pas ouvrir le lien ?** Copiez plutôt [la demande complète](references/questionnaire.md#la-demande-à-copier), qui marche sans lien.
+**Votre IA ne peut pas ouvrir le lien ?** Copiez plutôt [ce texte](references/questionnaire.md#la-demande-à-copier), qui marche sans lien.
+
+**Vous savez déjà pas mal de choses ?** Remplissez [la demande complète](modeles/demande-complete.md) : une fiche à compléter d'un coup, avec des idées de carte, d'histoires et d'enquête.
 
 **Pas d'IA ?** Suivez le [tutoriel pas à pas](TUTORIEL.md) avec un carnet.
 
@@ -76,13 +78,14 @@ N'invente jamais un nom ni une date.
 | **registre paroissial** | les actes tenus par l'église, avant l'état civil |
 | **table** | la liste des noms, souvent à la fin du registre |
 | **vue** | le numéro de l'image sur le site, différent du numéro de page |
+| **numéro Sosa** | le numéro d'un ancêtre : vous êtes le 1, votre père le 2, votre mère la 3 |
 | **relevé** ou **index** | une liste recopiée par quelqu'un : pratique, mais pas une preuve |
 
 ## Pour aller plus loin
 
 - [Comprendre un vieil acte](references/lire-les-actes.md), en français, latin, allemand ou néerlandais
 - [Faire travailler plusieurs IA ensemble](references/relier-les-ia.md)
-- [Modèles à recopier](modeles) : carnet, message à la famille, courriel aux archives
+- [Modèles à recopier](modeles) : demande complète, carnet, message à la famille, courriel aux archives
 
 ## Aider le projet
 

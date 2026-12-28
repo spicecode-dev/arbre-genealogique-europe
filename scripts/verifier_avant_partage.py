@@ -8,7 +8,7 @@ from pathlib import Path
 
 INTERDITS = {'.ged', '.docx', '.pdf', '.jpg', '.jpeg', '.png', '.xlsx', '.heic', '.webp'}
 # L'image d'exemple du projet, telle quelle : famille inventée.
-CONNUS = {'d43072210ae5791fbfacd5a0344ea22ac6030e3dfbf33aa8b01295f2687a4d59'}
+CONNUS = {'31841f5376068df81476168296bf8b1889ec382f6f72fd852390ed3f8dbd64f9'}
 COURRIEL = re.compile(r'[\w.+-]+@[\w-]+\.[\w.-]+')
 TELEPHONE = re.compile(r'(?<![\d/_.-])(?:\+\d{2}|0)[ ./]?\d{1,3}(?:[ ./]\d{2,3}){2,4}(?!\d)')
 
