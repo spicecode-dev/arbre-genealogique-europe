@@ -1,0 +1,12 @@
+# Données personnelles : ne jamais les mettre en ligne
+*.local.json
+ma-famille/
+actes/
+*.ged
+*.docx
+*.pdf
+*.jpg
+*.jpeg
+__pycache__/
+echanges.local/
+*.local/
