@@ -1,6 +1,6 @@
 # Luxembourg (province belge)
 
-Langue des actes récents : français, parfois allemand ou latin. Avant 1796, souvent le latin. Commencez par [Agatha](https://agatha.arch.be/), qui couvre tout le pays.
+Langue des actes récents : français, parfois allemand. Avant 1796, souvent le latin. Commencez par [Agatha](https://agatha.arch.be/), qui couvre tout le pays.
 
 ## Sites de la province
 

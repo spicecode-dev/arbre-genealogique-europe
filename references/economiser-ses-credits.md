@@ -7,17 +7,17 @@ Ce qui coûte le plus, c'est d'ouvrir des pages une par une. Ce qui demande le p
 | Tâche | Qui |
 | --- | --- |
 | Ouvrir les registres, tourner les pages, envoyer les images | un agent qui navigue : Muse, Grok, Gemini, ChatGPT ou un autre. Ou vous, sur votre téléphone. |
-| Lire l'acte, comparer, corriger l'arbre | Claude, ou l'IA que vous trouvez la plus fiable en lecture |
+| Lire l'acte, comparer, corriger l'arbre | l'IA « chef » : Claude, ou celle que vous trouvez la plus fiable en lecture |
 | Décider | vous |
 
 ## La routine
 
-1. Claude écrit une demande courte : trois recherches au plus, avec le registre et les vues exactes.
+1. L'IA chef écrit une demande courte : trois recherches au plus, avec le registre et les vues exactes.
 2. Vous la copiez à l'agent qui navigue. Il envoie les **pages entières**, sans recopier le texte.
-3. Vous donnez les images et les liens à Claude, qui lit.
-4. Claude note le résultat et prépare la demande suivante.
+3. Vous donnez les images et les liens à l'IA chef, qui lit.
+4. Elle note le résultat et prépare la demande suivante.
 
-Pour relier les IA entre elles : [`relier-les-ia.md`](relier-les-ia.md). La demande type est dans [`travailler-a-plusieurs-ia.md`](travailler-a-plusieurs-ia.md).
+La demande à copier et les façons de relier les IA : [`relier-les-ia.md`](relier-les-ia.md).
 
 ## Ce qui économise vraiment
 
@@ -26,7 +26,7 @@ Pour relier les IA entre elles : [`relier-les-ia.md`](relier-les-ia.md). La dema
 - Tenir le journal, pour ne jamais relire la même page.
 - Envoyer plusieurs images dans un seul message.
 - Ouvrir une nouvelle conversation quand elle devient très longue, avec le journal comme résumé.
-- Utiliser les scripts : ils contrôlent les dates et les âges sans consommer de crédits quand vous les lancez vous-même.
+- Utiliser les scripts : ils contrôlent les dates et les âges sans crédits si vous les lancez vous-même.
 
 ## Attention
 

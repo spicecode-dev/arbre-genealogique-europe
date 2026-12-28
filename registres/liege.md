@@ -50,6 +50,7 @@ Ce sont des repères pour gagner du temps : quel registre ouvrir, et à quelle v
 | Stavelot | actes 1807-1815 | [FamilySearch 794634](https://www.familysearch.org/ark:/61903/3:1:33SQ-G5FY-H95) |
 | Stavelot | table des mariages 1833-1842 | [Agatha 613887](https://agatha.arch.be/fr/data/images/523/523_9999_999_613887_000/0_0201) |
 | Stavelot | table des naissances 1871-1880 | [Agatha 1898329](https://agatha.arch.be/fr/data/images/523/523_9999_999_1898329_000/0_0844) |
+| Sart-lez-Spa | actes et tables 1798-1897, pièces de mariage 1864-1900 | [FamilySearch, liste des périodes](https://www.familysearch.org/fr/search/image/index?owc=SRG3-W3V%3A1381327712%3Fcc%3D2138505&cc=2138505) |
 | Sart-lez-Spa | actes 1800-1803 | [Agatha 797264](https://agatha.arch.be/fr/data/images/523/523_9999_999_797264_000/0_0072) |
 | Sart-lez-Spa | actes 1817-1825 | [Agatha 790216](https://agatha.arch.be/fr/data/images/523/523_9999_999_790216_000/0_0074) |
 | Sart-lez-Spa | actes 1826-1833 | [Agatha 790217](https://agatha.arch.be/fr/data/images/523/523_9999_999_790217_000/0_0026) |
@@ -59,7 +60,6 @@ Ce sont des repères pour gagner du temps : quel registre ouvrir, et à quelle v
 | La Gleize | actes 1837-1853 | [FamilySearch 794628](https://www.familysearch.org/ark:/61903/3:1:33S7-95NS-P4N) |
 | La Gleize | mariages 1867 | [Agatha 794629](https://agatha.arch.be/fr/data/images/523/523_9999_999_794629_000/0_0542) |
 | La Gleize | table des mariages 1891-1900 | [Agatha 2384600](https://agatha.arch.be/fr/data/images/523/523_9999_999_2384600_000/0_0841) |
-| Sart-lez-Spa | actes et tables 1798-1897, pièces de mariage 1864-1900 | [FamilySearch, liste des périodes](https://www.familysearch.org/fr/search/image/index?owc=SRG3-W3V%3A1381327712%3Fcc%3D2138505&cc=2138505) |
 | Recht | actes 1800-1870, en allemand, table à la fin de chaque année | [FamilySearch, liste des périodes](https://www.familysearch.org/fr/search/image/index?owc=SRPN-W3D%3A1008525801%3Fcc%3D2138505&cc=2138505) |
 | Wanne | actes et tables 1792-1900 | [FamilySearch, liste des périodes](https://www.familysearch.org/fr/search/image/index?owc=SRLT-4WL%3A1008524701%3Fcc%3D2138505&cc=2138505) |
 | Wanne | actes 1829-1857 | [FamilySearch 004620969](https://www.familysearch.org/ark:/61903/3:1:939F-DD2T-L) |

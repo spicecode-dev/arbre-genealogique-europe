@@ -10,7 +10,7 @@ Une famille suisse est rattachée à une **commune d'origine**, écrite sur les 
 2. Contrôler dans le répertoire des noms de famille : le même nom peut avoir plusieurs communes d'origine.
 3. Chercher dans le canton de cette commune, pas dans celui du dernier domicile.
 
-Avant 1962, le répertoire donne surtout les vieilles familles bourgeoises. Un nom présent dans une commune est une piste, pas une preuve.
+Le répertoire montre la situation de 1962. Un nom présent dans une commune est une piste, pas une preuve.
 
 ## Selon l'époque
 

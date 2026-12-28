@@ -8,7 +8,7 @@ Langue des actes récents : néerlandais. Avant 1796, souvent le latin. Commence
 | --- | --- | --- | --- |
 | [Archives de l'État à Gand](https://www.arch.be/index.php?l=nl&m=praktische-info&r=onze-leeszalen&d=gent) | salle de lecture ; registres en ligne sur Agatha | gratuit | signalé, à vérifier |
 | [Ville de Gand, données ouvertes](https://data.stad.gent/explore/?search=burgerlijke+stand) | état civil de Gand, 20e siècle | gratuit | signalé, à vérifier |
-| [Made in Aalst](https://madeinaalst.be/collecties/genealogie) | Alost : état civil, population, milice | à vérifier | signalé, à vérifier |
+| [Made in Aalst](https://madeinaalst.be/collecties/genealogie) | Alost : état civil, population, milice | non précisé | signalé, à vérifier |
 
 ## Registres déjà repérés
 

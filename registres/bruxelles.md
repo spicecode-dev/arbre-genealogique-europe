@@ -2,7 +2,7 @@
 
 Langue des actes récents : français et néerlandais. Avant 1796, souvent le latin. Commencez par [Agatha](https://agatha.arch.be/), qui couvre tout le pays.
 
-## Sites de la province
+## Sites de la région
 
 | Site | Ce qu'on y trouve | Accès | État |
 | --- | --- | --- | --- |

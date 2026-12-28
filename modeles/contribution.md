@@ -3,7 +3,7 @@
 Votre IA peut remplir ce texte. **Relisez-le avant de l'envoyer** : aucun nom de famille, aucun acte, aucune photo.
 
 ```text
-Type : nouveau registre / lien mort / correction / nouvelle règle / formule d'acte
+Type : page d'un pays / nouveau registre / lien mort / correction / nouvelle règle / formule d'acte
 Pays, province ou canton, commune ou paroisse :
 Contenu et années :
 Lien :

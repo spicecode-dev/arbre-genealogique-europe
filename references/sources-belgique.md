@@ -17,16 +17,14 @@ Accès constatés en décembre 2026. Ils peuvent changer.
 
 | Site | Ce qu'on y trouve | Accès |
 | --- | --- | --- |
-| [Agatha, Archives de l'État](https://agatha.arch.be/) | photos des registres de paroisse et d'état civil | gratuit, compte obligatoire |
-| Agatha, recherche de personnes | noms relevés par des bénévoles, sur le même site | gratuit, sans compte |
+| [Agatha, Archives de l'État](https://agatha.arch.be/) | photos des registres de paroisse et d'état civil ; recherche par nom dans les relevés de bénévoles | gratuit ; compte obligatoire pour les photos |
 | [FamilySearch, province de Liège](https://www.familysearch.org/search/collection/2138505) | photos de l'état civil, commune par commune | compte gratuit |
 | [FamilySearch](https://www.familysearch.org/) | autres provinces, arbres à vérifier | compte gratuit |
-| [Geneanet](https://www.geneanet.org/) | arbres et relevés de bénévoles | gratuit en partie ; pas d'outil automatique |
+| [Geneanet](https://www.geneanet.org/) | arbres, et [relevés de bénévoles](https://www.geneanet.org/releves-collaboratifs/) commune par commune | compte gratuit, une partie payante ; pas d'outil automatique |
 | [Geneawiki, Belgique](https://fr.geneawiki.com/wiki/Recherche_g%C3%A9n%C3%A9alogique_en_Belgique) | guide et fiches de communes | gratuit |
 | [Registre des morts de guerre](https://wardeadregister.be/fr) | soldats belges morts | gratuit |
 | [Bel-Memorial](https://bel-memorial.org/) | monuments, photos de soldats | gratuit |
 | [L'Avenir, nécrologies](https://necrologies.lavenir.net/) | avis de décès récents en Wallonie | gratuit |
-| [Geneanet, relevés collaboratifs](https://www.geneanet.org/releves-collaboratifs/) | actes relevés par des bénévoles, commune par commune | compte gratuit |
 | [Genealogie Online](https://www.genealogieonline.nl/fr/) | arbres en ligne, Belgique et Pays-Bas : pistes seulement | gratuit |
 | [Inmemoriam](https://www.inmemoriam.be/fr/) et [Enaos](https://www.enaos.eu/) | avis de décès récents | gratuit |
 | [OpenArchieven](https://www.openarchieven.nl/) | index des Pays-Bas et d'une partie de la Belgique | gratuit |
@@ -49,7 +47,7 @@ Accès constatés en décembre 2026. Ils peuvent changer.
 
 « À vérifier » : site signalé, pas encore testé. Les sites de chaque ville sont dans [`registres/`](../registres/README.md), province par province.
 
-Un ancêtre venu d'ailleurs : [Suisse](../pays/suisse.md), [France, Luxembourg, Allemagne et Pays-Bas](../pays/voisins.md).
+Un ancêtre venu d'ailleurs : [la liste des pays](../pays/README.md).
 
 ## Cas particuliers
 

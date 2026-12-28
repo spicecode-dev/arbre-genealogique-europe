@@ -1,4 +1,4 @@
-# Les registres par province
+# Belgique : les registres par province
 
 | Province | État |
 | --- | --- |

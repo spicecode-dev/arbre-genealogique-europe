@@ -14,13 +14,13 @@ L'état civil n'a pas commencé partout en même temps.
 
 | Région | État civil |
 | --- | --- |
-| Partout, sans interruption | depuis 1866, sauf les régions ci-dessous |
 | Sud, hors Sicile | depuis 1809 |
 | Modène et Reggio d'Émilie | depuis 1809 |
 | Sicile | depuis 1820 |
 | Toscane | bureau central créé en 1817 |
 | Royaume de Sardaigne (Piémont, Ligurie, Sardaigne…) | registres tenus selon des règles de l'État à partir de 1837 |
 | Ailleurs, dans le Nord et le Centre | une première période sous Napoléon, à partir de 1806 et jusque vers 1815, puis une coupure dans beaucoup d'endroits |
+| Toute l'Italie de l'époque, sans interruption | depuis 1866 |
 | Latium et Rome | depuis 1870 |
 | Vénétie et Frioul | depuis septembre 1871 en Vénétie. De 1816 à 1871, les curés tenaient les registres. |
 | Trentin, Haut-Adige, Trieste | après la Première Guerre mondiale |

@@ -18,7 +18,7 @@ Vous pouvez changer d'avis à tout moment. Sans réponse, c'est « me demander �
 
 ## Ce qu'elle peut envoyer seule
 
-- la page d'un pays qui manque, d'après [`modeles/pays.md`](../modeles/pays.md) ;
+- la page d'un pays qui manque, écrite d'après [`modeles/pays.md`](../modeles/pays.md) et collée dans un message ;
 - un registre ou un site : commune, années, lien, repères ;
 - un lien mort, ou un lien « à vérifier » qu'elle a ouvert ;
 - une formule d'acte sans nom ;

@@ -87,13 +87,13 @@ Garder les réponses « je ne sais pas » : ce sont les premières questions à 
 
 ## La demande à copier
 
-Pour ceux qui utilisent une autre IA, ou sans le skill :
+Pour une IA qui ne peut pas ouvrir ce projet :
 
 ```text
-Aide-moi à commencer mon arbre généalogique. Commence par me demander dans quel pays la famille a vécu. Pose-moi des questions, une à
-trois à la fois, et attends mes réponses. Commence par savoir de qui part l'arbre,
-puis mes parents, mes grands-parents et mes arrière-grands-parents : noms de
-naissance, lieux, dates même approximatives, mariages, frères et sœurs, métiers.
+Aide-moi à commencer mon arbre généalogique. Pose-moi des questions, une à
+trois à la fois, et attends mes réponses. Demande d'abord dans quel pays la
+famille a vécu et de qui part l'arbre. Puis mes parents, mes grands-parents et mes
+arrière-grands-parents : noms de naissance, lieux, dates même approximatives, mariages, frères et sœurs, métiers.
 Demande ensuite les villages, les langues parlées, les papiers que la famille a
 gardés, qui est la personne la plus âgée, et les histoires qu'on raconte.
 Demande-moi d'où vient chaque information. J'ai le droit de dire « je ne sais

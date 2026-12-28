@@ -7,7 +7,7 @@
 | « feu Jean » | Jean est mort à cette date |
 | « de relevée » | de l'après-midi |
 | « cejourd'hui » | aujourd'hui |
-| « officier de l'état civil » | bourgmestre ou échevin |
+| « officier de l'état civil » | bourgmestre ou échevin en Belgique, maire en France |
 | « septante », « nonante » | 70, 90 |
 | « aïeul », « aïeule » | grand-père, grand-mère |
 | « veuf en premières noces de » | sa première femme est morte |
@@ -15,7 +15,7 @@
 
 Au mariage, si les parents sont morts, l'acte nomme parfois les **grands-parents**, avec la date de leur mort. C'est l'acte le plus riche qu'on puisse trouver.
 
-## Allemand (cantons de l'Est)
+## Allemand (Allemagne, Suisse, est de la Belgique)
 
 | Allemand | Français |
 | --- | --- |
@@ -55,9 +55,13 @@ Au mariage, si les parents sont morts, l'acte nomme parfois les **grands-parents
 | obiit, sepultus | est mort, enterré |
 | Aegidius, Hubertus, Joannes | Gilles, Hubert, Jean |
 
+## Italien
+
+Les mots utiles sont dans [`pays/italie.md`](../pays/italie.md#mots-utiles).
+
 ## Calendrier républicain
 
-Utilisé dans les actes belges jusqu'à la fin de 1805. Garder la date d'origine et la conversion :
+Utilisé en France et en Belgique jusqu'à la fin de 1805. Garder la date d'origine et la conversion :
 
 ```bash
 python3 scripts/outils_belges.py date "6 fructidor an 10"
@@ -67,7 +71,7 @@ python3 scripts/outils_belges.py date "6 fructidor an 10"
 
 - Un nom mal lu fait chercher une famille qui n'existe pas. Comparer avec la signature et avec le même nom ailleurs dans le registre.
 - L'âge déclaré peut être faux de quinze ans. Croire d'abord une date de naissance écrite dans un acte de mariage.
-- Deux frères et sœurs peuvent porter le même prénom, surtout si le premier est mort petit.
+- Deux frères ou deux sœurs peuvent porter le même prénom, surtout si le premier est mort petit.
 - Un arbre en ligne peut contenir un nom mal lu. Chercher un nom du même village qui lui ressemble.
 - Le nombre écrit au milieu de la page est parfois le jour, pas le numéro de page.
 - Deux actes de suite, le même jour, avec les mêmes parents : des jumeaux.

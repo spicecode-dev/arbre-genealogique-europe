@@ -1,6 +1,6 @@
-# Chercher dans les pays voisins
+# France, Luxembourg, Allemagne, Pays-Bas
 
-Beaucoup de familles belges ont passé une frontière. Relevé en décembre 2026. Sauf mention contraire, ces sites sont **signalés, à vérifier**.
+Premiers liens, en attendant une page pour chaque pays. Relevé en décembre 2026. Sauf mention contraire, ces sites sont **signalés, à vérifier**.
 
 ## France
 
@@ -47,4 +47,4 @@ L'état civil est très bien indexé : on cherche par nom.
 
 ## Autres pays
 
-Partir du [wiki de FamilySearch](https://www.familysearch.org/fr/wiki/) : une page par pays. Vous connaissez bien un pays ? Proposez sa page : [`CONTRIBUTING.md`](../CONTRIBUTING.md). Pour la Suisse : [`suisse.md`](suisse.md).
+Voir [la liste des pays](README.md). Le [wiki de FamilySearch](https://www.familysearch.org/fr/wiki/) a aussi une page par pays.

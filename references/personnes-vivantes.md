@@ -20,7 +20,7 @@ L'IA prend le choix le plus prudent : elle garde l'information dans l'arbre priv
 
 ## À penser avant de dire oui
 
-- La personne concernée est-elle au courant ? Pour une page que d'autres verront, demandez-lui. En Belgique comme ailleurs en Europe, chacun peut demander de ne pas y figurer.
+- La personne concernée est-elle au courant ? Pour une page que d'autres verront, demandez-lui. En Europe, chacun peut demander de ne pas y figurer.
 - Pour un enfant, l'accord vient de ses parents.
 - Une date de naissance complète avec un lieu et le nom de la mère peut servir à une fraude. Sur une page partagée, l'année suffit souvent.
 

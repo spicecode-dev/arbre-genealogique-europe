@@ -8,7 +8,7 @@ Langue des actes récents : néerlandais. Avant 1796, souvent le latin. Commence
 | --- | --- | --- | --- |
 | [Archives de l'État à Louvain](https://www.arch.be/index.php?l=nl&m=praktische-info&r=onze-leeszalen&d=leuven) | salle de lecture ; registres en ligne sur Agatha | gratuit | signalé, à vérifier |
 | [Archiefbank Diest](https://archiefbank.diest.be/) | état civil et population | gratuit, compte | signalé, à vérifier |
-| [Itinera Nova, Louvain](https://www.leuven.be/itineranova) | registres des échevins, 14e au 18e siècle, transcrits par des bénévoles | à vérifier | signalé, à vérifier |
+| [Itinera Nova, Louvain](https://www.leuven.be/itineranova) | registres des échevins, 14e au 18e siècle, transcrits par des bénévoles | non précisé | signalé, à vérifier |
 
 ## Registres déjà repérés
 

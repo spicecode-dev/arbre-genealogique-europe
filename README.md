@@ -43,7 +43,7 @@ N'invente jamais un nom ni une date.
 
 ![Exemple d'arbre : chaque personne porte une étiquette « prouvé », « à confirmer » ou « hypothèse »](assets/exemple.png)
 
-*Famille inventée. Chaque personne porte une étiquette : on voit d'un coup d'œil ce qui est sûr.*
+*Famille inventée. On voit d'un coup d'œil ce qui est sûr.*
 
 ## Votre pays
 
