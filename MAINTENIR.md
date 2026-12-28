@@ -6,7 +6,7 @@ Pour la personne qui tient ce projet, et pour l'IA qui l'aide.
 
 1. Ouvrir l'onglet *Issues*.
 2. Pour un registre : ouvrir le lien, vérifier la commune, les années et un repère.
-3. Ajouter la ligne dans le fichier de la province, dans [`registres/`](registres/README.md), avec le mois de vérification.
+3. Ajouter la ligne dans le fichier de la province, dans [`registres/`](registres/README.md), ou du pays dans [`pays/`](pays/suisse.md), avec le mois de vérification.
 4. Remercier et fermer.
 
 ## Avant d'accepter

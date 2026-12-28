@@ -1,8 +1,10 @@
-# Arbre généalogique belge
+# Faire son arbre généalogique avec l'IA
+
+**Belgique et Suisse pour commencer, ouvert à tous les pays.**
 
 **Un projet commun de généalogie.** Chacun fait son arbre chez soi, en privé. Ce qui sert à tous, on le partage ici : où est le bon registre, à quelle page, comment lire un acte, quelle erreur éviter.
 
-Une méthode, des modèles et des outils pour construire et **vérifier** un arbre généalogique belge, acte par acte. Tout sert à la main. C'est aussi un skill pour Claude, qui lit les actes et dit ce qui est prouvé et ce qui ne l'est pas.
+Une méthode, des modèles et des outils pour construire et **vérifier** son arbre, acte par acte. La méthode marche partout. Les listes de registres couvrent surtout la Belgique et la Suisse. Français, Luxembourgeois ou d'ailleurs : [votre IA peut ouvrir la page de votre pays](pays/README.md), et les suivants en profitent. Tout sert à la main. C'est aussi un skill pour Claude, qui lit les actes et dit ce qui est prouvé et ce qui ne l'est pas.
 
 ## Par où commencer
 
@@ -10,18 +12,21 @@ Une méthode, des modèles et des outils pour construire et **vérifier** un arb
 | --- | --- |
 | que l'IA vous pose les bonnes questions pour commencer | [`references/questionnaire.md`](references/questionnaire.md) |
 | faire votre arbre, sans rien connaître | [`TUTORIEL.md`](TUTORIEL.md) |
-| savoir où chercher | [`references/sources-belgique.md`](references/sources-belgique.md) |
-| les sites et registres de votre province | [`registres/`](registres/README.md) |
+| choisir votre pays, ou en ajouter un | [`pays/`](pays/README.md) |
+| savoir où chercher en Belgique | [`references/sources-belgique.md`](references/sources-belgique.md) |
+| les sites et registres de votre province belge | [`registres/`](registres/README.md) |
 | relier Claude, ChatGPT, Gemini, Muse ou Grok | [`references/relier-les-ia.md`](references/relier-les-ia.md) |
+| chercher en Suisse | [`pays/suisse.md`](pays/suisse.md) |
+| chercher en France, au Luxembourg, en Allemagne ou aux Pays-Bas | [`pays/voisins.md`](pays/voisins.md) |
 | dépenser moins de crédits d'IA | [`references/economiser-ses-credits.md`](references/economiser-ses-credits.md) |
 | comprendre un vieil acte | [`references/lire-les-actes.md`](references/lire-les-actes.md) |
 | recopier un journal, une fiche ou un courriel | [`modeles/`](modeles) |
 
-Adaptation à la Belgique de [arbre-genealogique](https://github.com/glm02/arbre-genealogique) de glm02. Les règles de vérification s'inspirent aussi de [genesearch](https://github.com/datamoc/genesearch) de datamoc. Merci à eux.
+Adaptation, d'abord pour la Belgique, de [arbre-genealogique](https://github.com/glm02/arbre-genealogique) de glm02. Les règles de vérification s'inspirent aussi de [genesearch](https://github.com/datamoc/genesearch) de datamoc. Merci à eux.
 
 ## Installer le skill (facultatif)
 
-**Dans l'application Claude** : télécharger ce dépôt en zip (bouton *Code*, puis *Download ZIP*) et l'ajouter dans les réglages des skills, si votre compte le permet.
+**Dans l'application Claude** : télécharger ce dépôt en zip (bouton vert *Code*, puis *Download ZIP*) et l'ajouter dans les réglages des skills, si votre compte le permet.
 
 **Dans Claude Code** : copier ce dossier dans `~/.claude/skills/arbre-genealogique-belge`.
 
@@ -70,12 +75,13 @@ Vanhouture, né vers 1899 près de Bruyère-sur-Hoëgne.
 | `TUTORIEL.md` | le pas à pas pour débuter |
 | `SKILL.md` | la méthode complète, pour l'IA |
 | `references/questionnaire.md` | les questions de départ, posées par l'IA |
-| `references/sources-belgique.md` | où chercher, selon la période |
-| `registres/` | sites et registres, un fichier par province |
+| `references/sources-belgique.md` | où chercher en Belgique, selon la période |
+| `registres/` | sites et registres, un fichier par province belge |
+| `pays/` | Suisse, pays voisins, et comment ajouter le vôtre |
 | `references/economiser-ses-credits.md` | répartir le travail entre plusieurs IA |
 | `references/lire-les-actes.md` | formules en français, allemand, néerlandais et latin |
 | `references/travailler-a-plusieurs-ia.md` | consigne type et contrôle des réponses |
-| `modeles/` | journal, fiche mystère, messages, courriel aux archives, contribution, carnet partagé des IA |
+| `modeles/` | journal, fiche mystère, messages, courriel aux archives, contribution, page d'un pays, carnet partagé des IA |
 | `scripts/priorites.py` | les liens à prouver d'abord |
 | `scripts/trous.py` | ce qui manque, et les âges impossibles |
 | `scripts/outils_belges.py` | dates républicaines et délais belges |
@@ -101,7 +107,7 @@ python3 scripts/verifier_avant_partage.py . --noms VotreNom,AutreNom
 
 ## Aider
 
-**Vos trouvailles servent à tous.** Un registre repéré, un lien mort, une meilleure règle : votre IA peut préparer le texte, vous le relisez et vous l'envoyez. Elle peut aussi [envoyer d'elle-même](references/contribuer-tout-seul.md), si vous lui avez dit oui une fois. Voir [`CONTRIBUTING.md`](CONTRIBUTING.md). Jamais de donnée personnelle.
+**Vos trouvailles servent à tous.** Un pays qui manque, un registre repéré, un lien mort, une meilleure règle : votre IA peut préparer le texte, vous le relisez et vous l'envoyez. Elle peut aussi [envoyer d'elle-même](references/contribuer-tout-seul.md), si vous lui avez dit oui une fois. Voir [`CONTRIBUTING.md`](CONTRIBUTING.md). Jamais de donnée personnelle.
 
 ## Licence
 

@@ -13,8 +13,7 @@ Déjà essayé : [liste].
 Pour chaque réponse, donne TOUTES les sources : lien complet, registre, commune,
 année, numéro d'acte, numéro d'image.
 Dis si tu as lu l'acte original, un index ou un arbre en ligne.
-Recopie les noms exactement comme ils sont écrits.
-Joins la capture de la page entière et un gros plan.
+Ne transcris pas l'acte : joins l'image de la page entière et dis où regarder.
 Si tu ne trouves rien, dis où tu as cherché et avec quelles orthographes.
 Ne contourne aucun blocage. Si tu tombes sur une personne vivante, arrête-toi et
 demande-moi avant d'aller plus loin.

@@ -4,7 +4,7 @@ Votre IA peut remplir ce texte. **Relisez-le avant de l'envoyer** : aucun nom de
 
 ```text
 Type : nouveau registre / lien mort / correction / nouvelle règle / formule d'acte
-Province et commune ou paroisse :
+Pays, province ou canton, commune ou paroisse :
 Contenu et années :
 Lien :
 Repères (exemple : vue 84 = 1733, table à la vue 304) :

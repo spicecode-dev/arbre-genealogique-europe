@@ -4,6 +4,7 @@ about: Un repère pour aider les autres à trouver la bonne page
 title: "[Registre] commune, années"
 ---
 
+- Pays, province ou canton :
 - Commune ou paroisse :
 - Contenu (baptêmes, mariages, tables…) et années :
 - Lien :

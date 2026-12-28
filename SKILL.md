@@ -1,19 +1,21 @@
 ---
 name: arbre-genealogique-belge
-description: Construire et vérifier un arbre généalogique belge, acte par acte. À utiliser pour « commence mon arbre », « fais mon arbre », « retrouve mes ancêtres belges », « lis cet acte », « cherche un mariage dans Agatha ou FamilySearch », « vérifie mon arbre » ou « qu'est-ce qui reste à prouver ».
+description: Construire et vérifier un arbre généalogique, acte par acte. Sources détaillées pour la Belgique et la Suisse, méthode valable pour tout pays. À utiliser pour « commence mon arbre », « fais mon arbre », « retrouve mes ancêtres », « lis cet acte », « cherche un mariage dans Agatha ou FamilySearch », « vérifie mon arbre » ou « qu'est-ce qui reste à prouver ».
 ---
 
-# Arbre généalogique belge
+# Arbre généalogique
 
 Règle qui passe avant tout : **rien n'est inventé**. Un trou s'écrit comme un trou.
 
 Fichiers utiles (chemins relatifs au dossier du skill) :
 
 - `references/questionnaire.md` : l'entretien de départ, mené par l'IA. À ouvrir pour tout nouvel arbre.
-- `references/sources-belgique.md` : où chercher, période par période. À lire avant de chercher.
+- `pays/README.md` : la liste des pays, et quoi faire quand le pays manque. À lire avant de chercher.
+- `references/sources-belgique.md` : où chercher en Belgique, période par période.
 - `references/lire-les-actes.md` : formules en français, allemand, néerlandais et latin, calendrier républicain.
 - `references/travailler-a-plusieurs-ia.md` : consignes types et contrôle des réponses.
-- `registres/` : sites et registres déjà repérés, un fichier par province. Ouvrir seulement celui de la province cherchée.
+- `registres/` : sites et registres déjà repérés, un fichier par province belge. Ouvrir seulement celui de la province cherchée.
+- `pays/suisse.md` et `pays/voisins.md` : ancêtres suisses, français, luxembourgeois, allemands ou néerlandais.
 - `references/personnes-vivantes.md` : quand demander l'accord pour les vivants.
 - `references/relier-les-ia.md` : faire passer les demandes entre l'IA chef et les IA chercheuses.
 - `scripts/relais.py` : envoyer une demande à une autre IA en ligne de commande, avec accord.
@@ -42,6 +44,10 @@ Finir par un résumé à corriger, l'arbre de départ, les trous et les trois pr
 3. **État civil, de 1796 à environ 1920** : commencer par le **mariage**. Il nomme les parents des deux mariés.
 4. **Registres de paroisse, avant 1796** : baptêmes, mariages, sépultures, souvent en latin.
 5. **Compléments** : registres de population, pièces de mariage, notaires, presse, milice, morts de guerre.
+
+**Le pays d'abord.** Demander dans quel pays la famille a vécu, puis ouvrir le bon fichier de `pays/`. Ne pas appliquer les dates et les délais belges ailleurs. Si le pays manque : chercher les archives officielles, ouvrir chaque lien, remplir `modeles/pays.md`, s'en servir pour la personne, puis proposer la page au projet selon l'accord donné. Ne jamais refuser un arbre parce que son pays n'est pas encore là.
+
+Chemin ci-dessous : Belgique. En Suisse, trouver d'abord le **lieu d'origine**.
 
 Chemin dans un registre : table alphabétique de fin d'année ou table décennale, puis numéro, puis photo de l'acte.
 

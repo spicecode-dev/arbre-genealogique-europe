@@ -1,6 +1,8 @@
 # Faire son arbre pas à pas
 
-Pour les débutants. Une seule branche à la fois. Comptez une soirée pour les étapes 1 à 3.
+Pour les débutants, dans tous les pays. Les dates et les sites cités en exemple sont belges : pour un autre pays, ouvrez d'abord [`pays/`](pays/README.md).
+
+Une seule branche à la fois. Comptez une soirée pour les étapes 1 à 3.
 
 Pas besoin d'une IA pour suivre ce tutoriel : elle aide surtout à lire les vieilles écritures et à ne rien oublier.
 
@@ -31,7 +33,7 @@ Créez un compte gratuit sur [Agatha](https://agatha.arch.be/) et sur [FamilySea
 3. Ouvrez la page de l'acte et lisez-la jusqu'en bas.
 4. Recommencez avec les parents que vous venez de trouver.
 
-Où chercher selon l'époque : [`references/sources-belgique.md`](references/sources-belgique.md). Les sites et les registres déjà repérés, province par province : [`registres/`](registres/README.md).
+Où chercher selon l'époque : [`references/sources-belgique.md`](references/sources-belgique.md). Les sites et les registres déjà repérés, province par province : [`registres/`](registres/README.md). Un ancêtre suisse : [`pays/suisse.md`](pays/suisse.md). Français, luxembourgeois, allemand ou néerlandais : [`pays/voisins.md`](pays/voisins.md).
 
 ## 5. Lire l'acte
 

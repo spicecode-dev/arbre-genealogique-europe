@@ -10,6 +10,19 @@ Langue des actes : français, ou allemand dans les cantons de l'Est. Avant 1796,
 | [Archives de l'État à Eupen](https://www.arch.be/index.php?l=de&m=praktische-informationen&r=unsere-lesesale&d=eupen) | Eupen, Malmedy, Saint-Vith | gratuit | signalé, à vérifier |
 | [FamilySearch, province de Liège](https://www.familysearch.org/search/collection/2138505) | photos de l'état civil par commune | compte gratuit | ouvert et vérifié |
 
+## Relevés et listes utiles
+
+| Source | Ce qu'on y trouve | Accès |
+| --- | --- | --- |
+| Geneanet, relevés de Sart-lez-Spa : [naissances](https://www.geneanet.org/releves-collaboratifs/view/73806), [mariages](https://www.geneanet.org/releves-collaboratifs/view/73807), [décès](https://www.geneanet.org/releves-collaboratifs/view/73808) | 1798 à 1919, avec les parents. Ajouter le numéro de l'acte à la fin de l'adresse. | compte gratuit |
+| [Geneanet, mariages de Stavelot](https://www.geneanet.org/releves-collaboratifs/view/43854) | 1800 à 1900, avec la vue du registre | compte gratuit |
+| [Généalogies de Theux](https://genealogiesdetheux.be/) | listes de mariages de 1806 à 1900 | gratuit, sans compte |
+| Ralph Jackmuth, Sart-lez-Spa : [mariages 1660-1683](https://www.ahnenforschung-jackmuth.de/?page_id=1823), [noms de famille et années manquantes](https://www.ahnenforschung-jackmuth.de/?page_id=1815) | relevés des registres, en allemand | gratuit |
+| [Livre des familles de Sart, 1616-1732](https://www.cardamina.net/artikeldetails.php?aid=672&sprache=3) | toutes les familles, en allemand | livre payant |
+| [Archives de Stavelot-Malmedy](https://search.arch.be/fr/rechercher-des-archives/resultats/ead/index/eadid/BE-A0523_701220_700067_FRE/node/c:9.c:2.c:1.) | actes de justice et de la principauté, 1343 à 1830 : inventaire en ligne, actes à Liège | gratuit |
+
+Un relevé dit où est l'acte. Il reste à ouvrir l'original.
+
 ## Registres déjà repérés autour de Stavelot
 
 Ce sont des repères pour gagner du temps : quel registre ouvrir, et à quelle vue. Relevés en décembre 2026, ils peuvent changer. Agatha et FamilySearch demandent un compte gratuit.
@@ -25,6 +38,7 @@ Ce sont des repères pour gagner du temps : quel registre ouvrir, et à quelle v
 | Soiron | baptêmes 1688-1745 | [Agatha 02577](https://agatha.arch.be/fr/data/images/523/523_0500_000_02577_000/0_0001_a) | pas de table des noms |
 | Soiron | mariages 1730-1744 | [Agatha 02568](https://agatha.arch.be/fr/data/images/523/523_0500_000_02568_000/B_0001) | 52 vues |
 | Soiron | mariages 1744-1766 | [Agatha 02569](https://agatha.arch.be/fr/data/images/523/523_0500_000_02569_000/0_0069) | en français, nomme souvent les parents. Vue 37 = pages 68-69, 1744. |
+| Wanne | baptêmes, mariages, décès 1715-1800 | | indiqués « Manquant » sur Agatha |
 | Sprimont | baptêmes 1580-1755, mariages 1580-1748 | | indiqués « Manquant » sur Agatha |
 
 ### État civil (depuis 1796)
@@ -45,6 +59,9 @@ Ce sont des repères pour gagner du temps : quel registre ouvrir, et à quelle v
 | La Gleize | actes 1837-1853 | [FamilySearch 794628](https://www.familysearch.org/ark:/61903/3:1:33S7-95NS-P4N) |
 | La Gleize | mariages 1867 | [Agatha 794629](https://agatha.arch.be/fr/data/images/523/523_9999_999_794629_000/0_0542) |
 | La Gleize | table des mariages 1891-1900 | [Agatha 2384600](https://agatha.arch.be/fr/data/images/523/523_9999_999_2384600_000/0_0841) |
+| Sart-lez-Spa | actes et tables 1798-1897, pièces de mariage 1864-1900 | [FamilySearch, liste des périodes](https://www.familysearch.org/fr/search/image/index?owc=SRG3-W3V%3A1381327712%3Fcc%3D2138505&cc=2138505) |
+| Recht | actes 1800-1870, en allemand, table à la fin de chaque année | [FamilySearch, liste des périodes](https://www.familysearch.org/fr/search/image/index?owc=SRPN-W3D%3A1008525801%3Fcc%3D2138505&cc=2138505) |
+| Wanne | actes et tables 1792-1900 | [FamilySearch, liste des périodes](https://www.familysearch.org/fr/search/image/index?owc=SRLT-4WL%3A1008524701%3Fcc%3D2138505&cc=2138505) |
 | Wanne | actes 1829-1857 | [FamilySearch 004620969](https://www.familysearch.org/ark:/61903/3:1:939F-DD2T-L) |
 
 Certains films sont mal rangés : des actes de Stavelot de 1808 se trouvent dans un [film classé sous Stembert](https://www.familysearch.org/ark:/61903/3:1:33S7-95FC-W1Q).

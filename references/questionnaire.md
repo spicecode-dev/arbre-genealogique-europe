@@ -36,10 +36,12 @@ Dès que la personne ne sait plus, passer à la branche suivante.
 
 ## Tour 3 : les lieux et la langue
 
-1. Dans quels villages la famille a-t-elle vécu ? *(Le nom d'avant la fusion des communes de 1977 est le plus utile.)*
+Si le pays n'est pas encore dans [`pays/`](../pays/README.md), l'IA cherche elle-même les archives officielles et prépare sa page.
+
+1. Dans quel pays et dans quels villages la famille a-t-elle vécu ? *(En Belgique, le nom d'avant la fusion des communes de 1977 est le plus utile.)*
 2. Parlait-on français, néerlandais, allemand, wallon ?
-3. Quelqu'un vient-il d'un autre pays ?
-4. Une religion ? *(Facultatif : cela dit quel registre ouvrir avant 1796.)*
+3. Quelqu'un vient-il d'un autre pays ? *(Pour la Suisse, demander le « lieu d'origine » écrit sur ses papiers : voir [`suisse.md`](../pays/suisse.md).)*
+4. Une religion ? *(Facultatif : cela dit quel registre ouvrir avant l'état civil.)*
 
 ## Tour 4 : les papiers
 
@@ -70,7 +72,6 @@ Qui, dans la famille, garde ces papiers ? Qui est la personne la plus âgée à 
 
 1. Quelles IA utilisez-vous déjà (Claude, ChatGPT, Gemini, Muse, Grok…) ? L'une d'elles peut-elle ouvrir des sites pour vous ?
 2. Travaillez-vous sur téléphone ou sur ordinateur ?
-
 3. Voulez-vous que l'IA envoie d'elle-même au projet commun ce qui peut aider les autres, jamais rien sur votre famille ? Oui, demander à chaque fois, ou non : voir [`contribuer-tout-seul.md`](contribuer-tout-seul.md).
 
 L'IA propose alors le pont le plus simple : voir [`relier-les-ia.md`](relier-les-ia.md).
@@ -89,7 +90,7 @@ Garder les réponses « je ne sais pas » : ce sont les premières questions à 
 Pour ceux qui utilisent une autre IA, ou sans le skill :
 
 ```text
-Aide-moi à commencer mon arbre généalogique belge. Pose-moi des questions, une à
+Aide-moi à commencer mon arbre généalogique. Commence par me demander dans quel pays la famille a vécu. Pose-moi des questions, une à
 trois à la fois, et attends mes réponses. Commence par savoir de qui part l'arbre,
 puis mes parents, mes grands-parents et mes arrière-grands-parents : noms de
 naissance, lieux, dates même approximatives, mariages, frères et sœurs, métiers.
