@@ -3,10 +3,12 @@
 
 python3 scripts/verifier_avant_partage.py . --noms Dupont,Lambert
 """
-import argparse, json, re, sys
+import argparse, hashlib, json, re, sys
 from pathlib import Path
 
 INTERDITS = {'.ged', '.docx', '.pdf', '.jpg', '.jpeg', '.png', '.xlsx', '.heic', '.webp'}
+# L'image d'exemple du projet, telle quelle : famille inventée.
+CONNUS = {'d43072210ae5791fbfacd5a0344ea22ac6030e3dfbf33aa8b01295f2687a4d59'}
 COURRIEL = re.compile(r'[\w.+-]+@[\w-]+\.[\w.-]+')
 TELEPHONE = re.compile(r'(?<![\d/_.-])(?:\+\d{2}|0)[ ./]?\d{1,3}(?:[ ./]\d{2,3}){2,4}(?!\d)')
 
@@ -20,6 +22,8 @@ def controle(dossier, noms):
         if '.local.' in f.name:
             alertes.append(f'{f} : fichier privé (.local)')
         if f.suffix.lower() in INTERDITS:
+            if hashlib.sha256(f.read_bytes()).hexdigest() in CONNUS:
+                continue
             alertes.append(f"{f} : photo, document ou arbre, à retirer s'il vient de votre famille")
             continue
         try:

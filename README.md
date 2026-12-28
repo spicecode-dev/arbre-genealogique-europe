@@ -4,10 +4,6 @@
 
 Votre IA vous pose des questions, vous aide à trouver les actes et à les lire. Elle vous dit toujours ce qui est **prouvé** et ce qui ne l'est pas. Pas besoin de savoir programmer, ni de connaître la généalogie.
 
-![Exemple d'arbre : chaque personne porte une étiquette « prouvé », « à confirmer » ou « hypothèse »](assets/exemple.png)
-
-*Famille inventée. Chaque personne porte une étiquette : on voit d'un coup d'œil ce qui est sûr.*
-
 ## Commencer maintenant
 
 1. Copiez ce texte.
@@ -15,12 +11,15 @@ Votre IA vous pose des questions, vous aide à trouver les actes et à les lire.
 3. Répondez comme vous parlez. « Je ne sais pas » est une bonne réponse.
 
 ```text
-Aide-moi à faire mon arbre généalogique avec la méthode de ce projet :
+Aide-moi à faire mon arbre généalogique avec ce projet :
 https://github.com/spicecode-dev/arbre-genealogique-belge
-Lis d'abord SKILL.md et references/questionnaire.md. Si tu ne peux pas ouvrir le
-lien, dis-le-moi au lieu de deviner.
-Demande-moi dans quel pays ma famille a vécu, puis pose-moi les questions du
-questionnaire, une à trois à la fois. N'invente jamais un nom ni une date.
+
+Lis d'abord SKILL.md et references/questionnaire.md.
+Si tu ne peux pas ouvrir le lien, dis-le-moi, ne devine pas.
+
+Demande-moi dans quel pays ma famille a vécu, puis pose-moi
+les questions du questionnaire, une à trois à la fois.
+N'invente jamais un nom ni une date.
 ```
 
 **Votre IA ne peut pas ouvrir le lien ?** Copiez plutôt [la demande complète](references/questionnaire.md#la-demande-à-copier), qui marche sans lien.
@@ -30,7 +29,7 @@ questionnaire, une à trois à la fois. N'invente jamais un nom ni une date.
 ## Comment ça marche
 
 1. **Vous racontez** ce que la famille sait, et vous photographiez les vieux papiers.
-2. **L'IA dit où chercher** : quel registre, quelle année, quelle page.
+2. **L'IA dit où chercher** : quel pays, quel registre, quelles années.
 3. **Vous ouvrez l'acte ensemble** et vous le lisez.
 4. **Chaque lien reçoit une étiquette**, puis on remonte d'une génération.
 
@@ -39,6 +38,10 @@ questionnaire, une à trois à la fois. N'invente jamais un nom ni une date.
 | **prouvé** | l'acte d'origine a été vu et lu |
 | **à confirmer** | vu dans une liste, un avis de décès ou l'arbre de quelqu'un d'autre |
 | **hypothèse** | une déduction ou un souvenir de famille |
+
+![Exemple d'arbre : chaque personne porte une étiquette « prouvé », « à confirmer » ou « hypothèse »](assets/exemple.png)
+
+*Famille inventée. Chaque personne porte une étiquette : on voit d'un coup d'œil ce qui est sûr.*
 
 ## Votre pays
 
