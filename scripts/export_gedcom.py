@@ -6,6 +6,8 @@ import json
 import re
 import sys
 
+from vivants import avertir, marquer
+
 MOIS = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
 GED = "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()
 STATUTS = {"prouve": "prouvé", "a_confirmer": "à confirmer", "hypothese": "hypothèse"}
@@ -46,6 +48,7 @@ def note(texte, niveau=1):
 
 
 def gedcom(donnees, inclure_vivants=False):
+    donnees = marquer(donnees)
     personnes = {str(p["id"]): p for p in donnees.get("personnes", [])}
     xref = {cle: f"@I{n}@" for n, cle in enumerate(personnes, 1)}
     familles, sexes = {}, {}
@@ -83,7 +86,7 @@ def gedcom(donnees, inclure_vivants=False):
             if p.get("note"):
                 lignes += note(p["note"])
             for s in p.get("sources") or []:
-                lignes += note(" · ".join(str(s[c]) for c in ("libelle", "detail", "url") if s.get(c)))
+                lignes += note(" · ".join(str(s[c]) for c in ("libelle", "detail", "citation", "url") if s.get(c)))
         for n, (couple, famille) in enumerate(familles.items(), 1):
             if cle in couple:
                 lignes.append(f"1 FAMS @F{n}@")
@@ -109,6 +112,8 @@ def main():
         donnees = json.load(f)
     with open(options.sortie, "w", encoding="utf-8") as f:
         f.write(gedcom(donnees, options.inclure_vivants))
+    if not options.inclure_vivants:
+        avertir(donnees)
     print(f"{options.sortie} : {len(donnees.get('personnes', []))} personnes", file=sys.stderr)
 
 

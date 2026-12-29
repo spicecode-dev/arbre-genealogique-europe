@@ -17,7 +17,8 @@
       "statut_mere": "prouve",
       "sources": [
         {
-          "libelle": "Carnet de mariage fictif"
+          "libelle": "Carnet de mariage fictif",
+          "citation": "Camomille, enfant de Barnabé Octave Vanhouture et de Perpétue Tamarelle"
         }
       ]
     },
@@ -49,12 +50,14 @@
         {
           "libelle": "Acte de naissance n° 14 (fictif)",
           "url": "https://example.org/acte-14",
-          "detail": "Bruyère-sur-Hoëgne, 1931"
+          "detail": "Bruyère-sur-Hoëgne, 1931",
+          "citation": "fils d'Anatole Vanhouteur, tonnelier, et d'Églantine Brassecourt, son épouse"
         }
       ]
     },
     {
       "id": "mere",
+      "vivant": false,
       "prenoms": "Perpétue",
       "nom": "Tamarelle",
       "naissance": {

@@ -83,6 +83,7 @@ N'invente jamais un nom ni une date.
 
 ## Pour aller plus loin
 
+- [Qui peut chercher sur quel site : vous, ou l'IA ?](references/qui-peut-chercher.md)
 - [Comprendre un vieil acte](references/lire-les-actes.md), en français, latin, allemand ou néerlandais
 - [Faire travailler plusieurs IA ensemble](references/relier-les-ia.md)
 - [Modèles à recopier](modeles) : demande complète, carnet, message à la famille, courriel aux archives
@@ -112,6 +113,9 @@ Ils demandent Python 3, sans rien d'autre à installer. Votre IA peut les lancer
 | --- | --- |
 | `scripts/priorites.py` | dit quels liens prouver d'abord |
 | `scripts/trous.py` | montre ce qui manque et les âges impossibles |
+| `scripts/preuves.py` | relit ce qui est marqué « prouvé » et dit ce qui ne tient pas |
+| `scripts/meme_personne.py` | compare un acte et une personne : la même, ou un homonyme ? |
+| `scripts/vivants.py` | dit qui sera masqué comme personne vivante, et pourquoi |
 | `scripts/arbre_html.py` | fait la page web de l'image ci-dessus |
 | `scripts/dossier.py` | fait une fiche par personne |
 | `scripts/export_gedcom.py` | fait un fichier pour Gramps, Geneanet ou Heredis |
@@ -137,6 +141,6 @@ Pour la personne qui tient le projet : [`MAINTENIR.md`](MAINTENIR.md).
 
 ## Merci
 
-Adaptation de [arbre-genealogique](https://github.com/glm02/arbre-genealogique) de glm02. Des règles de contrôle s'inspirent de [genesearch](https://github.com/datamoc/genesearch) de datamoc, de [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail) de Nacho Iacovino, d'un article de Cemini23 sur l'Italie, et de celui de Baptiste Dubois, « Faites votre arbre généalogique avec l'IA » (X, 23 décembre 2026).
+Adaptation de [arbre-genealogique](https://github.com/glm02/arbre-genealogique) de glm02. Des règles de contrôle s'inspirent de [genesearch](https://github.com/datamoc/genesearch) de datamoc, de [paper-trail](https://github.com/nachoiacovino/skills/tree/main/skills/paper-trail) de Nacho Iacovino, d'[ethical-genealogy-agent-kit](https://github.com/starl3xx/ethical-genealogy-agent-kit) de starl3xx (sites réservés à l'humain, personnes vivantes, homonymes, citations), d'un article de Cemini23 sur l'Italie, et de celui de Baptiste Dubois, « Faites votre arbre généalogique avec l'IA » (X, 23 décembre 2026).
 
 Licence [MIT](LICENSE) : libre à copier, modifier et partager.

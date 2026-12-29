@@ -6,6 +6,8 @@ import json
 import sys
 from html import escape
 
+from vivants import avertir, marquer
+
 STATUTS = {"prouve": "prouvé", "a_confirmer": "à confirmer", "hypothese": "hypothèse"}
 
 CSS = """
@@ -86,6 +88,7 @@ def texte(valeur):
 
 class Arbre:
     def __init__(self, donnees, inclure_vivants=False, theme="clair"):
+        donnees = marquer(donnees)
         self.theme = theme
         self.donnees = donnees
         self.inclure_vivants = inclure_vivants
@@ -143,7 +146,8 @@ class Arbre:
             if url.lower().startswith(("https://", "http://")):
                 libelle = f'<a href="{texte(url)}" rel="noopener noreferrer">{libelle}</a>'
             detail = f" : {texte(source['detail'])}" if source.get("detail") else ""
-            lignes.append(f"<li>{libelle}{detail}</li>")
+            citation = f"<br>« {texte(source['citation'])} »" if source.get("citation") else ""
+            lignes.append(f"<li>{libelle}{detail}{citation}</li>")
         if not lignes:
             return "<p><em>Aucune source</em></p>"
         return f"<details><summary>Sources ({len(lignes)})</summary><ul>{''.join(lignes)}</ul></details>"
@@ -247,7 +251,8 @@ def main():
     args = analyse.parse_args()
     try:
         with open(args.donnees, encoding="utf-8") as fichier:
-            arbre = Arbre(json.load(fichier), args.inclure_vivants, args.theme)
+            donnees = json.load(fichier)
+        arbre = Arbre(donnees, args.inclure_vivants, args.theme)
         page = arbre.page()
     except (OSError, ValueError) as erreur:
         sys.exit(f"Erreur : {erreur}")
@@ -255,6 +260,8 @@ def main():
         fichier.write(page)
     for avertissement in dict.fromkeys(arbre.avertissements):
         print(f"Attention : {avertissement}", file=sys.stderr)
+    if not args.inclure_vivants:
+        avertir(donnees)
     print(f"{args.sortie} : {len(arbre.personnes)} personne(s)")
 
 

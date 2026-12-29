@@ -9,6 +9,7 @@ import unicodedata
 from pathlib import Path
 
 from arbre_html import STATUTS
+from vivants import avertir, marquer
 
 TYPES = {
     "militaire": "Anciens combattants et service militaire",
@@ -41,7 +42,7 @@ def source(element):
     valeur = element.get("source") or {}
     if isinstance(valeur, str):
         return valeur
-    return " ; ".join(str(valeur[c]) for c in ("libelle", "detail", "url") if valeur.get(c)) or "aucune source"
+    return " ; ".join(str(valeur[c]) for c in ("libelle", "detail", "citation", "url") if valeur.get(c)) or "aucune source"
 
 
 def fiche(personne, personnes, inclure_vivants=False):
@@ -83,6 +84,7 @@ def marquants(personnes, inclure_vivants=False):
 
 
 def ranger(donnees, racine, inclure_vivants=False):
+    donnees = marquer(donnees)
     personnes = {str(p["id"]): p for p in donnees.get("personnes", [])}
     for dossier in ("personnes", "actes", "rapports"):
         (racine / dossier).mkdir(parents=True, exist_ok=True)
@@ -93,8 +95,8 @@ def ranger(donnees, racine, inclure_vivants=False):
     journal = racine / "journal.md"
     if not journal.exists():
         journal.write_text(
-            "# Journal de recherche\n\n| Date | Question | Source consultée | Résultat | Suite |\n"
-            "| --- | --- | --- | --- | --- |\n",
+            "# Journal de recherche\n\n| Date | Question | Source consultée | Nom témoin retrouvé | Résultat | Suite |\n"
+            "| --- | --- | --- | --- | --- | --- |\n",
             encoding="utf-8",
         )
     ignore = racine / ".gitignore"
@@ -111,9 +113,12 @@ def main():
     args = analyse.parse_args()
     try:
         with open(args.donnees, encoding="utf-8") as fichier:
-            nombre = ranger(json.load(fichier), Path(args.sortie), args.inclure_vivants)
+            donnees = json.load(fichier)
+        nombre = ranger(donnees, Path(args.sortie), args.inclure_vivants)
     except (OSError, ValueError, KeyError) as erreur:
         sys.exit(f"Erreur : {erreur}")
+    if not args.inclure_vivants:
+        avertir(donnees)
     print(f"{args.sortie} : {nombre} fiche(s), personnes vivantes {'incluses' if args.inclure_vivants else 'masquées'}")
 
 

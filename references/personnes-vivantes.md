@@ -32,7 +32,15 @@ Et dans le projet public sur GitHub : aucune donnée de votre famille, vivante o
 
 ## Avec les outils
 
-`"vivant": true` masque la personne dans les fichiers produits. Après votre accord :
+`"vivant": true` masque la personne dans les fichiers produits. **Un oubli est rattrapé** : une personne sans décès noté, qui a pu naître il y a moins de 110 ans, est masquée aussi. Pour voir la liste, et pourquoi :
+
+```bash
+python3 scripts/vivants.py ma-famille.local.json
+```
+
+Elle est décédée ? Notez le décès, ou `"vivant": false` si la date est inconnue. Attention : la note d'une personne décédée peut nommer un vivant, et aucun outil ne le voit. Relisez avant de partager.
+
+Pour tout afficher, après votre accord :
 
 ```bash
 python3 scripts/arbre_html.py ma-famille.local.json -o mon-arbre.html --inclure-vivants

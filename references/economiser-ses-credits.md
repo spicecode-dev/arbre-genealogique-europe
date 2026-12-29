@@ -6,7 +6,7 @@ Ce qui coûte le plus, c'est d'ouvrir des pages une par une. Ce qui demande le p
 
 | Tâche | Qui |
 | --- | --- |
-| Ouvrir les registres, tourner les pages, envoyer les images | un agent qui navigue : Muse, Grok, Gemini, ChatGPT ou un autre. Ou vous, sur votre téléphone. |
+| Ouvrir les registres, tourner les pages, envoyer les images | vous, sur votre téléphone ou votre ordinateur. Ou un agent qui navigue (Muse, Grok, Gemini, ChatGPT…), [là où le site l'accepte](qui-peut-chercher.md). |
 | Lire l'acte, comparer, corriger l'arbre | l'IA « chef » : Claude, ou celle que vous trouvez la plus fiable en lecture |
 | Décider | vous |
 
@@ -31,5 +31,5 @@ La demande à copier et les façons de relier les IA : [`relier-les-ia.md`](reli
 ## Attention
 
 - Une IA qui navigue peut inventer un nom ou annoncer « rien » sur la bonne page. Ne validez jamais sans voir l'image.
-- Lisez les conditions de chaque site : certains interdisent les outils automatiques, comme Geneanet. Une page à la fois, sans contourner un blocage.
+- Certains sites sont pour vous seul, comme Geneanet ou Matricula : [`qui-peut-chercher.md`](qui-peut-chercher.md). Une page à la fois, sans contourner un blocage.
 - Ne donnez à aucune IA vos mots de passe. Pour les personnes vivantes, c'est vous qui dites oui avant chaque envoi : [`personnes-vivantes.md`](personnes-vivantes.md).
